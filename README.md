@@ -9,6 +9,7 @@
 | [01_curso_y_evaluaciones.md](01_curso_y_evaluaciones.md) | Sílabo, cronograma, pesos de evaluación, PC1 (enunciado completo), propuesta final e inconsistencias entre documentos |
 | [02_apuntes_teoria.md](02_apuntes_teoria.md) | Apuntes de las diapositivas: Intro ML, ML1 (repaso), ML2 (aprendizaje estadístico) y Gradient Descent |
 | [03_PD1_notebooks_y_datos.md](03_PD1_notebooks_y_datos.md) | Notebooks de la PD1 y diccionario de los CSV |
+| [PLAN_PC1.md](PLAN_PC1.md) | Plan de trabajo grupal de la PC1: reparto, cronograma, decisiones de limpieza y checklist |
 
 ## Mapa de archivos
 
