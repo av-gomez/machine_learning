@@ -1,0 +1,14 @@
+﻿# Archivo original ya extraído en PD1_Materiales/
+*.zip
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
