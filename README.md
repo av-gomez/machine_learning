@@ -1,38 +1,33 @@
 # Machine Learning para Ciencias Sociales — Diplomatura 2026 (PUCP · QLAB)
 
-Índice de la carpeta. Los archivos se movieron desde Descargas el 2026-12-03.
+## Tarea actual: PC1
 
-## Cómo está organizada la información
+Entrega: **domingo 6 de diciembre de 2026, 11:59 pm**, en Paideia (meta interna: 8:00 pm).
 
-| Archivo .md | Contenido |
+| Archivo | Qué es |
 |---|---|
-| [01_curso_y_evaluaciones.md](01_curso_y_evaluaciones.md) | Sílabo, cronograma, pesos de evaluación, PC1 (enunciado completo), propuesta final e inconsistencias entre documentos |
-| [02_apuntes_teoria.md](02_apuntes_teoria.md) | Apuntes de las diapositivas: Intro ML, ML1 (repaso), ML2 (aprendizaje estadístico) y Gradient Descent |
-| [03_PD1_notebooks_y_datos.md](03_PD1_notebooks_y_datos.md) | Notebooks de la PD1 y diccionario de los CSV |
-| [PLAN_PC1.md](PLAN_PC1.md) | Plan de trabajo grupal de la PC1: reparto, cronograma, decisiones de limpieza y checklist |
+| [PLAN_PC1.md](PLAN_PC1.md) | Plan del grupo: reparto, cronograma, decisiones de limpieza y checklist |
+| `PC1_Diplomatura_2026.pdf` | Enunciado de la PC1 (5 p.) |
+| `empleo_informalidad_peru.csv` | Dataset de la PC1 |
+| `pc1/` | Notebooks del grupo (se crean en la reunión de arranque) |
 
-## Mapa de archivos
+Enunciado resumido en [01_curso_y_evaluaciones.md](curso/0_apuntes/01_curso_y_evaluaciones.md#4-pc1-práctica-calificada-1-20-pts).
 
-| Archivo | Qué es | Ver |
-|---|---|---|
-| `SILABO-MACHINELEARNING-2026-DiploCSS.pdf` | Sílabo del curso (5 p.) | 01 |
-| `PC1_Diplomatura_2026.pdf` | Práctica Calificada 1 (5 p.): GD + informalidad laboral + modelos | 01 |
-| `PropuestaIndicacionesCCSS.pdf` | Indicaciones del proyecto final (2 p.) | 01 |
-| `Intro ML.pdf` | Clase 1: historia de la IA, definición de ML, dos culturas, aplicaciones (47 p.) | 02 |
-| `ML1.pdf` | Repaso de cálculo, optimización y probabilidad (57 p.) | 02 |
-| `ML2.pdf` | Aprendizaje supervisado, sesgo-varianza, CV, bootstrap, Ridge/Lasso (52 p.) | 02 |
-| `Entendiendo Gradient Descent.pdf` | Gradient descent paso a paso (14 p.) | 02 |
-| `Flujo_de_trabajo_ML.png` | Diagrama del flujo de trabajo de ML supervisado | 02 |
-| `PD1 - Materiales-20261203.zip` | ZIP original de la PD1 (ya extraído en `PD1_Materiales/`) | 03 |
-| `PD1_Materiales/` | 3 notebooks + 3 CSV | 03 |
-| `empleo_informalidad_peru.csv` | Dataset de la PC1 (idéntico al de `PD1_Materiales/`, mismo SHA-256) | 03 |
+## Material del curso (`curso/`)
 
-## Lo más urgente
+| Carpeta | Contenido |
+|---|---|
+| `0_apuntes/` | [01_curso_y_evaluaciones.md](curso/0_apuntes/01_curso_y_evaluaciones.md): sílabo, cronograma, pesos, PC1 y propuesta final · [02_apuntes_teoria.md](curso/0_apuntes/02_apuntes_teoria.md): apuntes de las diapositivas · [03_PD1_notebooks_y_datos.md](curso/0_apuntes/03_PD1_notebooks_y_datos.md): notebooks de la PD1 y diccionario de los CSV |
+| `1_silabo_y_proyecto/` | `SILABO-MACHINELEARNING-2026-DiploCSS.pdf` (5 p.) · `PropuestaIndicacionesCCSS.pdf`: indicaciones del proyecto final (2 p.) |
+| `2_diapositivas/` | En orden de clase: `Intro ML.pdf` (47 p.) → `ML1.pdf`, repaso de cálculo, optimización y probabilidad (57 p.) → `ML2.pdf`, aprendizaje estadístico, CV, Ridge/Lasso (52 p.) → `Entendiendo Gradient Descent.pdf` (14 p.) · `Flujo_de_trabajo_ML.png` |
+| `3_PD1/` | `PD1_Materiales/`: 3 notebooks (plantillas de las preguntas 1, 2 y 3 de la PC1) + 3 CSV · ZIP original (no se sube a git) |
 
-- **PC1:** entrega el **6 de diciembre de 2026, 11:59 pm**, en Paideia. Va en grupos de 4 y la sube un solo integrante, en un único `.ipynb`.
-- **Idea general del proyecto:** **15 de diciembre** (1 página).
+## Próximas fechas
+
+- **PC1:** 6 de diciembre, 11:59 pm.
+- **Idea general del proyecto:** 15 de diciembre (1 página).
 - **Exposiciones:** 6, 9 y 10 de enero.
-- **Propuesta final:** **17 de enero** (máximo 3,000 palabras / 10 páginas).
+- **Propuesta final:** 17 de enero (máximo 3,000 palabras / 10 páginas).
 
 ## Nota técnica
 

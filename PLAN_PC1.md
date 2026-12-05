@@ -1,6 +1,6 @@
 # Plan de trabajo: PC1 (grupo de 3)
 
-[← Índice](README.md) · Enunciado detallado en [01_curso_y_evaluaciones.md](01_curso_y_evaluaciones.md#4-pc1-práctica-calificada-1-20-pts) · Datos en [03_PD1_notebooks_y_datos.md](03_PD1_notebooks_y_datos.md)
+[← Índice](README.md) · Enunciado detallado en [01_curso_y_evaluaciones.md](curso/0_apuntes/01_curso_y_evaluaciones.md#4-pc1-práctica-calificada-1-20-pts) · Datos en [03_PD1_notebooks_y_datos.md](curso/0_apuntes/03_PD1_notebooks_y_datos.md)
 
 - **Entrega:** domingo **6 de diciembre de 2026, 11:59 pm**, en Paideia.
 - **Formato:** **un solo** `.ipynb`, subido por una integrante, con los nombres de las tres.
@@ -50,7 +50,7 @@ P1 (A) ────────────────────────�
 
 ## 4. Decisiones de limpieza para acordar el viernes
 
-Hay que acordarlas juntas porque afectan a la P2, la P3 y el EDA. El diagnóstico previo (sección de datos de [03](03_PD1_notebooks_y_datos.md)) ya mostró estos casos.
+Hay que acordarlas juntas porque afectan a la P2, la P3 y el EDA. El diagnóstico previo (sección de datos de [03](curso/0_apuntes/03_PD1_notebooks_y_datos.md)) ya mostró estos casos.
 
 | Problema detectado | Opción por discutir |
 |---|---|

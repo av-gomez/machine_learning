@@ -1,8 +1,8 @@
 # PD1: notebooks y datasets
 
-[← Índice](README.md)
+[← Índice](../../README.md)
 
-Carpeta: `PD1_Materiales/`, extraída de `PD1 - Materiales-20261203.zip`. Cada notebook sirve de **plantilla** para una pregunta de la PC1.
+Carpeta: `curso/3_PD1/PD1_Materiales/`, extraída de `PD1 - Materiales-20261203.zip`. Cada notebook sirve de **plantilla** para una pregunta de la PC1.
 
 | Notebook | Sirve para | Datos |
 |---|---|---|
@@ -96,7 +96,7 @@ Sigue el flujo datos → X/y → split → modelo → fit → predict → evalua
 
 ### `empleo_informalidad_peru.csv` (PC1): 15,060 × 16
 
-Hay dos copias (raíz y `PD1_Materiales/`) y son idénticas.
+Hay dos copias (raíz y `curso/3_PD1/PD1_Materiales/`) y son idénticas.
 
 - **Objetivos:**
   - `empleo_formal`: 0 = 10,397 y 1 = 4,663, es decir, **31% formal**.

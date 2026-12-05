@@ -1,6 +1,6 @@
 # Apuntes de teoría (diapositivas)
 
-[← Índice](README.md)
+[← Índice](../../README.md)
 
 Todas las diapositivas son de Pavel Coronado (QLAB, PUCP).
 

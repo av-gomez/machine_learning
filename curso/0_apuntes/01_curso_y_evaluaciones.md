@@ -1,6 +1,6 @@
 # Curso, cronograma y evaluaciones
 
-[← Índice](README.md)
+[← Índice](../../README.md)
 
 ## 1. Datos del curso (sílabo)
 
