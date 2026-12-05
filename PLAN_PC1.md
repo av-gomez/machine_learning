@@ -6,7 +6,7 @@
 - **Formato:** **un solo** `.ipynb`, subido por una integrante, con los nombres de las tres.
 - **Meta interna:** subirlo el domingo a las **8:00 pm**, para tener margen.
 
-> ⚠️ El enunciado pide grupos **de 4**. Somos 3: conviene confirmarlo con el asistente (ajaguila@pucp.edu.pe) antes del viernes.
+> ⚠️ El enunciado pide grupos **de 4**. Somos 3: conviene confirmarlo hoy con el asistente (ajaguila@pucp.edu.pe).
 
 ---
 
@@ -14,9 +14,11 @@
 
 | Integrante | Responsable de | Pts | Usa como plantilla |
 |---|---|---|---|
-| **A** (nombre: ______) | **P1** Gradient descent (completa) + **2.4** EDA | 6 + 2 = 8 | Notebook 1 y notebook 2 (secciones 4–6) |
-| **B** (nombre: ______) | **2.1–2.3** Diagnóstico, calidad y preprocesamiento → genera la base limpia | 6 | Notebook 2 (secciones 1–3) |
-| **C** (nombre: ______) | **P3** Clasificación y regresión + **integración** del notebook final | 6 | Notebook 3 |
+| **A**: Jhanela (Jhane080) | **P1** Gradient descent (completa) + **2.4** EDA | 6 + 2 = 8 | Notebook 1 y notebook 2 (secciones 4–6) |
+| **B**: fampueroc | **2.1–2.3** Diagnóstico, calidad y preprocesamiento → genera la base limpia | 6 | Notebook 2 (secciones 1–3) |
+| **C**: Amanda (av-gomez) | **P3** Clasificación y regresión + **integración** del notebook final + **subida a Paideia** | 6 | Notebook 3 |
+
+*Propuesta de reparto: pueden intercambiar roles. Amanda queda como C porque es la dueña del repo y le toca integrar y subir.*
 
 **Por qué así:**
 - La P1 no depende de nada, así que A la termina rápido y luego toma el EDA.
@@ -38,9 +40,9 @@ P1 (A) ────────────────────────�
 
 | Cuándo | A | B | C | Todas |
 |---|---|---|---|---|
-| **Jue 3 dic (noche)** | — | — | — | **Reunión de arranque (30 min):** leer la PC1, confirmar el reparto y crear los notebooks en el repo |
-| **Vie 4 dic** | P1 completa: 1.1 a 1.4, gráficos y respuestas | 2.1 y 2.2: descriptivos, percentiles, tabla de problemas | Esqueleto de la P3 con limpieza provisional (`dropna`, `drop_duplicates`) | — |
-| **Vie 4 dic (noche)** | — | Presenta la tabla de calidad | — | **Checkpoint (20 min):** acordar las decisiones de limpieza (sección 4) |
+| **Vie 4 dic (ya)** | — | — | — | **Reunión de arranque (20 min):** aceptar la invitación al repo, confirmar el reparto y crear los notebooks |
+| **Vie 4 dic (noche)** | P1 completa: 1.1 a 1.4, gráficos y respuestas | 2.1 y 2.2: descriptivos, percentiles, tabla de problemas | Esqueleto de la P3 con limpieza provisional (`dropna`, `drop_duplicates`) | — |
+| **Sáb 5 dic (11 am, al salir de clase)** | — | Presenta la tabla de calidad | — | **Checkpoint (20 min):** acordar las decisiones de limpieza (sección 4) |
 | **Sáb 5 dic (después de clase)** | 2.4: univariado, bivariado, correlaciones, top 3 | 2.3 y exporta `data/empleo_limpio.csv` **antes de las 3 pm** | Vuelve a correr la P3 con la base final y escribe las respuestas 3.1f y 3.2d | — |
 | **Sáb 5 dic (noche)** | Revisa la P3 de C | Revisa la P1 y el 2.4 de A | Revisa la P2 de B | **Revisión cruzada:** ¿cada inciso tiene su respuesta y su justificación? |
 | **Dom 6 dic (después de clase)** | — | — | Integra `PC1_final.ipynb`, hace *Restart & Run All* y pone los nombres | Lectura final juntas |
