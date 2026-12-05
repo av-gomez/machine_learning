@@ -1,4 +1,4 @@
-# Machine Learning para Ciencias Sociales — Diplomatura 2026 (PUCP · QLAB)
+# Machine Learning para Ciencias Sociales
 
 ## Tarea actual: PC1
 
