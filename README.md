@@ -1,8 +1,8 @@
-# Machine Learning para Ciencias Sociales — Diplomatura 2026 (PUCP · QLAB)
+# Machine Learning para Ciencias Sociales
 
 ## Tarea actual: PC1
 
-Entrega: **domingo 6 de diciembre de 2026, 11:59 pm**, en Paideia (meta interna: 8:00 pm).
+Entrega: **domingo 6 de diciembre de 2026, 11:59 pm**
 
 | Archivo | Qué es |
 |---|---|
