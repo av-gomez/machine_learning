@@ -7,7 +7,7 @@ Entrega: **domingo 6 de diciembre de 2026, 11:59 pm**
 | Archivo | Qué es |
 |---|---|
 | `PC1_Diplomatura_2026.pdf` | Enunciado de la PC1 |
-| `empleo_informalidad_peru.csv` | Dataset de la PC1 |
+| `pc1/empleo_informalidad_peru.csv` | Dataset de la PC1 |
 | `pc1/P1_descenso_gradiente.ipynb` | Pregunta 1 |
 | `pc1/P2_informalidad.ipynb` | Pregunta 2 |
 | `pc1/empleo_limpio.csv` | Base limpia de la P2, para la P3 |

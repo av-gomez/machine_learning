@@ -96,7 +96,7 @@ Sigue el flujo datos → X/y → split → modelo → fit → predict → evalua
 
 ### `empleo_informalidad_peru.csv` (PC1): 15,060 × 16
 
-Hay dos copias (raíz y `curso/3_PD1/PD1_Materiales/`) y son idénticas.
+Hay dos copias (`pc1/` y `curso/3_PD1/PD1_Materiales/`) y son idénticas.
 
 - **Objetivos:**
   - `empleo_formal`: 0 = 10,397 y 1 = 4,663, es decir, **31% formal**.
