@@ -28,7 +28,6 @@ Castellano,15.0,8.0,6.0,Urbano,Selva,Servicios,6 a 10,0,Secundaria,1,0,4.6099587
 Castellano,0.0,44.0,2.0,Urbano,Lima Metropolitana,Comercio,1 a 5,0,Superior no universitaria,1,0,6.586268201917995
 Castellano,2.0,37.0,5.0,Rural,Selva,Agropecuario,1 a 5,0,Secundaria,1,0,5.463789431246498
 Castellano,13.0,41.0,6.0,Urbano,Lima Metropolitana,Servicios,51 a mas,1,Superior universitaria,1,0,8.283471387147033
-Castellano,1.0,49.0,1.0,Rural,Sierra,Agropecuario,1 a 5,0,Secundaria,1,1,6.140121593095365
 Castellano,6.0,49.0,2.0,Urbano,Costa,Transporte,6 a 10,0,Superior no universitaria,1,0,6.6958730799449455
 Castellano,37.0,34.0,7.0,Urbano,Lima Metropolitana,Agropecuario,1 a 5,0,Superior universitaria,0,1,6.7955491633579514
 Castellano,52.0,45.0,4.0,Urbano,Costa,Servicios,1 a 5,0,Superior no universitaria,1,1,6.4777566706245615
@@ -57,6 +56,7 @@ Castellano,1.0,37.0,2.0,Urbano,Lima Metropolitana,Manufactura,11 a 50,1,Secundar
 Castellano,15.0,50.0,4.0,Urbano,Lima Metropolitana,Comercio,6 a 10,0,Superior universitaria,0,0,7.364958582494716
 Castellano,24.0,40.0,6.0,Urbano,Sierra,Transporte,1 a 5,0,Superior universitaria,0,1,7.206577568151444
 Otra lengua originaria,26.0,31.0,5.0,Urbano,Costa,Servicios,1 a 5,0,Primaria,0,0,6.476002662112588
+Castellano,0.0,47.0,5.0,Urbano,Costa,Agropecuario,1 a 5,0,Superior universitaria,0,0,6.640803507978946
 Quechua,9.0,25.0,5.0,Rural,Sierra,Agropecuario,1 a 5,0,Primaria,0,0,5.786836029791487
 Castellano,22.0,40.0,2.0,Urbano,Lima Metropolitana,Servicios,51 a mas,1,Primaria,0,0,7.6014123295362825
 Castellano,33.0,36.0,4.0,Urbano,Selva,Transporte,1 a 5,0,Superior no universitaria,1,0,6.982807091292856
@@ -115,6 +115,7 @@ Castellano,37.0,31.0,5.0,Rural,Costa,Transporte,51 a mas,1,Secundaria,1,1,6.7281
 Castellano,0.0,36.0,4.0,Rural,Selva,Comercio,11 a 50,0,Superior universitaria,1,0,6.3981455823437114
 Quechua,11.0,50.0,3.0,Urbano,Sierra,Manufactura,1 a 5,0,Secundaria,1,0,7.020646368558093
 Aimara,25.0,51.0,4.0,Urbano,Sierra,Servicios,51 a mas,1,Secundaria,0,0,7.789967891869383
+Quechua,0.0,30.0,3.0,Rural,Sierra,Agropecuario,51 a mas,0,Superior no universitaria,1,0,5.899212187402895
 Castellano,11.0,64.0,2.0,Urbano,Costa,Manufactura,11 a 50,0,Secundaria,1,0,6.638711757860122
 Castellano,38.0,30.0,5.0,Urbano,Lima Metropolitana,Comercio,51 a mas,0,Primaria,1,1,6.710194188128661
 Castellano,30.0,37.0,8.0,Urbano,Costa,Servicios,51 a mas,1,Superior universitaria,0,1,8.885795125191326
@@ -163,6 +164,7 @@ Castellano,21.0,44.0,5.0,Urbano,Costa,Transporte,1 a 5,0,Superior universitaria,
 Castellano,21.0,64.0,1.0,Urbano,Lima Metropolitana,Construccion,6 a 10,1,Secundaria,0,1,8.207148257062842
 Quechua,16.0,39.0,3.0,Rural,Sierra,Agropecuario,1 a 5,0,Secundaria,0,1,6.699783551285148
 Castellano,21.0,36.0,1.0,Urbano,Costa,Servicios,51 a mas,0,Secundaria,0,1,7.307551013184376
+Castellano,0.0,39.0,3.0,Urbano,Costa,Comercio,1 a 5,0,Superior universitaria,0,0,6.911866815021851
 Castellano,25.0,47.0,3.0,Urbano,Costa,Servicios,51 a mas,1,Superior no universitaria,0,1,8.407309126586275
 Castellano,21.0,59.0,4.0,Rural,Selva,Construccion,11 a 50,0,Secundaria,1,0,7.065391306493967
 Castellano,47.0,34.0,2.0,Urbano,Costa,Agropecuario,1 a 5,0,Secundaria,1,1,6.017668212604618
@@ -384,6 +386,7 @@ Castellano,26.0,23.0,4.0,Urbano,Lima Metropolitana,Transporte,51 a mas,0,Superio
 Quechua,0.0,63.0,5.0,Urbano,Lima Metropolitana,Servicios,1 a 5,0,Secundaria,1,0,7.269400848865955
 Castellano,4.0,50.0,5.0,Urbano,Lima Metropolitana,Comercio,51 a mas,0,Superior universitaria,1,0,7.495097400645106
 Otra lengua originaria,24.0,40.0,5.0,Rural,Selva,Construccion,1 a 5,0,Sin nivel,0,0,5.988434962547617
+Castellano,0.0,70.0,2.0,Urbano,Costa,Transporte,6 a 10,0,Superior universitaria,0,0,7.468810031111814
 Castellano,15.0,79.0,5.0,Urbano,Sierra,Comercio,51 a mas,1,Secundaria,0,1,8.602385080808432
 Castellano,18.0,58.0,3.0,Urbano,Lima Metropolitana,Comercio,1 a 5,1,Superior universitaria,0,1,7.910623627118672
 Castellano,17.0,57.0,5.0,Urbano,Lima Metropolitana,Manufactura,51 a mas,0,Primaria,1,0,6.441998618583725
@@ -512,6 +515,7 @@ Castellano,9.0,31.0,4.0,Urbano,Lima Metropolitana,Servicios,1 a 5,0,Superior no 
 Quechua,29.0,60.0,2.0,Urbano,Sierra,Comercio,1 a 5,0,Secundaria,1,0,7.244306083945348
 Castellano,17.0,60.0,1.0,Urbano,Lima Metropolitana,Comercio,1 a 5,1,Superior no universitaria,0,1,7.848227273217222
 Castellano,29.0,27.0,4.0,Urbano,Costa,Transporte,51 a mas,0,Secundaria,1,1,8.205710108778504
+Quechua,0.0,39.0,5.0,Rural,Sierra,Agropecuario,1 a 5,0,Superior no universitaria,1,0,6.005342797140691
 Castellano,13.0,60.0,3.0,Urbano,Sierra,Servicios,1 a 5,1,Superior no universitaria,1,0,6.870250692440862
 Castellano,43.0,23.0,5.0,Urbano,Selva,Transporte,1 a 5,0,Superior no universitaria,1,1,6.318914058231408
 Castellano,53.0,37.0,3.0,Urbano,Lima Metropolitana,Servicios,51 a mas,0,Secundaria,1,0,7.423860938791903
@@ -657,7 +661,6 @@ Aimara,25.0,56.0,3.0,Rural,Sierra,Servicios,11 a 50,1,Superior no universitaria,
 Castellano,39.0,52.0,3.0,Urbano,Lima Metropolitana,Comercio,6 a 10,0,Secundaria,1,1,6.3907606660706175
 Castellano,7.0,48.0,4.0,Urbano,Lima Metropolitana,Comercio,51 a mas,0,Superior no universitaria,1,0,7.372287718527901
 Castellano,16.0,29.0,4.0,Rural,Costa,Agropecuario,1 a 5,0,Secundaria,1,1,6.402928294019547
-Castellano,0.0,50.0,1.0,Urbano,Selva,Transporte,1 a 5,0,Secundaria,1,1,6.673866706131747
 Castellano,43.0,46.0,1.0,Urbano,Lima Metropolitana,Comercio,6 a 10,0,Superior no universitaria,0,1,7.359722220741721
 Castellano,0.0,48.0,2.0,Urbano,Costa,Comercio,1 a 5,0,Superior universitaria,0,0,7.226383540323932
 Castellano,13.0,37.0,5.0,Urbano,Lima Metropolitana,Construccion,6 a 10,0,Secundaria,0,1,7.753709379785841
@@ -778,6 +781,7 @@ Castellano,36.0,47.0,6.0,Urbano,Lima Metropolitana,Manufactura,51 a mas,1,Secund
 Castellano,49.0,30.0,3.0,Urbano,Costa,Servicios,1 a 5,0,Primaria,1,0,6.289789779658243
 Castellano,5.0,46.0,3.0,Urbano,Lima Metropolitana,Transporte,1 a 5,0,Superior universitaria,1,0,7.450480652153917
 Castellano,1.0,23.0,2.0,Urbano,Selva,Transporte,1 a 5,0,Superior no universitaria,0,0,6.969010290296648
+Castellano,0.0,49.0,5.0,Urbano,Lima Metropolitana,Comercio,51 a mas,1,Superior universitaria,0,0,7.566062536699374
 Castellano,36.0,36.0,2.0,Urbano,Lima Metropolitana,Servicios,51 a mas,0,Primaria,1,0,6.768803508329221
 Castellano,8.0,32.0,4.0,Urbano,Lima Metropolitana,Servicios,51 a mas,1,Superior universitaria,0,1,7.49038422122656
 Castellano,16.0,40.0,6.0,Rural,Selva,Transporte,1 a 5,0,Secundaria,1,0,6.416045772408377
@@ -1201,6 +1205,7 @@ Castellano,21.0,50.0,4.0,Urbano,Costa,Comercio,51 a mas,1,Secundaria,1,1,6.71352
 Castellano,24.0,79.0,8.0,Urbano,Lima Metropolitana,Comercio,11 a 50,0,Secundaria,0,0,8.423557009694962
 Castellano,13.0,41.0,4.0,Urbano,Lima Metropolitana,Comercio,11 a 50,0,Superior universitaria,1,0,7.311024644878453
 Castellano,9.0,32.0,2.0,Urbano,Lima Metropolitana,Construccion,1 a 5,0,Secundaria,1,0,6.964201772800487
+Castellano,0.0,32.0,6.0,Urbano,Lima Metropolitana,Comercio,1 a 5,0,Superior no universitaria,0,0,7.365085184805377
 Otra lengua originaria,13.0,43.0,5.0,Rural,Selva,Construccion,6 a 10,0,Secundaria,1,0,6.365851699645285
 Castellano,19.0,30.0,11.0,Rural,Sierra,Construccion,1 a 5,0,Secundaria,1,0,6.06923544540644
 Castellano,50.0,34.0,3.0,Urbano,Lima Metropolitana,Comercio,6 a 10,1,Secundaria,1,0,6.9159714337534774
@@ -1339,6 +1344,7 @@ Castellano,7.0,28.0,4.0,Urbano,Sierra,Comercio,1 a 5,0,Secundaria,1,0,6.05509640
 Castellano,25.0,18.0,7.0,Rural,Sierra,Agropecuario,1 a 5,0,Primaria,0,0,6.075460967012034
 Castellano,3.0,43.0,2.0,Urbano,Costa,Servicios,51 a mas,0,Secundaria,1,0,7.442182188350453
 Aimara,16.0,45.0,5.0,Rural,Sierra,Transporte,1 a 5,0,Superior no universitaria,1,0,6.028398994901044
+Castellano,0.0,44.0,5.0,Urbano,Selva,Manufactura,51 a mas,0,Superior universitaria,1,0,6.964126160577735
 Aimara,18.0,29.0,5.0,Rural,Sierra,Manufactura,1 a 5,0,Secundaria,0,0,6.54557951897237
 Castellano,23.0,46.0,8.0,Urbano,Costa,Construccion,6 a 10,1,Superior universitaria,0,1,8.085616113907221
 Castellano,26.0,45.0,7.0,Urbano,Lima Metropolitana,Agropecuario,51 a mas,1,Secundaria,0,1,8.631617704655861
@@ -1552,6 +1558,7 @@ Castellano,29.0,31.0,5.0,Rural,Costa,Agropecuario,1 a 5,0,Secundaria,1,1,5.25739
 Castellano,6.0,41.0,5.0,Urbano,Lima Metropolitana,Transporte,1 a 5,0,Superior universitaria,0,0,6.475386490674205
 Castellano,35.0,32.0,6.0,Rural,Sierra,Comercio,1 a 5,0,Secundaria,1,1,6.449790886414747
 Castellano,0.0,31.0,1.0,Urbano,Sierra,Agropecuario,11 a 50,1,Superior universitaria,1,1,6.307570068794066
+Castellano,0.0,36.0,7.0,Urbano,Costa,Comercio,11 a 50,0,Superior no universitaria,1,0,5.441941406630912
 Castellano,32.0,30.0,8.0,Rural,Costa,Servicios,11 a 50,0,Secundaria,1,0,6.147613229597914
 Aimara,0.0,18.0,6.0,Rural,Sierra,Agropecuario,1 a 5,0,Secundaria,1,0,4.356067595503785
 Castellano,25.0,47.0,5.0,Urbano,Sierra,Comercio,11 a 50,1,Superior universitaria,1,1,6.922811365136121
@@ -1651,6 +1658,7 @@ Castellano,0.0,32.0,3.0,Urbano,Costa,Servicios,51 a mas,1,Superior universitaria
 Castellano,32.0,35.0,3.0,Rural,Costa,Comercio,1 a 5,0,Primaria,0,1,5.578861524593351
 Castellano,9.0,68.0,3.0,Urbano,Sierra,Comercio,11 a 50,0,Superior universitaria,0,0,7.069304238210812
 Castellano,8.0,11.0,9.0,Rural,Selva,Agropecuario,1 a 5,0,Secundaria,1,0,4.641694960670463
+Castellano,0.0,43.0,2.0,Urbano,Selva,Manufactura,51 a mas,1,Superior no universitaria,1,0,7.071378098968549
 Castellano,37.0,44.0,7.0,Urbano,Sierra,Manufactura,1 a 5,1,Secundaria,1,0,7.768609407966394
 Castellano,8.0,54.0,2.0,Urbano,Costa,Comercio,51 a mas,1,Secundaria,1,0,7.607555280372183
 Castellano,26.0,45.0,3.0,Urbano,Lima Metropolitana,Comercio,51 a mas,0,Secundaria,0,1,7.303977805723369
@@ -1930,6 +1938,7 @@ Castellano,0.0,71.0,4.0,Urbano,Selva,Servicios,11 a 50,0,Secundaria,0,0,7.169042
 Castellano,9.0,54.0,2.0,Urbano,Selva,Construccion,51 a mas,1,Superior universitaria,1,0,7.599997049782342
 Castellano,0.0,28.0,5.0,Urbano,Lima Metropolitana,Comercio,1 a 5,0,Superior universitaria,1,0,6.3772880149608575
 Castellano,16.0,45.0,5.0,Rural,Selva,Manufactura,11 a 50,1,Secundaria,1,1,6.591042531471763
+Castellano,0.0,39.0,3.0,Urbano,Sierra,Manufactura,51 a mas,1,Superior universitaria,1,0,7.041805287102393
 Castellano,41.0,56.0,2.0,Urbano,Lima Metropolitana,Manufactura,51 a mas,0,Secundaria,1,1,7.378646014632608
 Castellano,12.0,17.0,5.0,Rural,Sierra,Servicios,1 a 5,0,Secundaria,1,1,5.398207949362832
 Castellano,27.0,55.0,1.0,Urbano,Selva,Agropecuario,1 a 5,0,Secundaria,0,1,7.094301233762528
@@ -1963,6 +1972,7 @@ Castellano,44.0,31.0,4.0,Rural,Sierra,Comercio,1 a 5,0,Primaria,0,1,6.0885005096
 Castellano,11.0,57.0,3.0,Urbano,Selva,Transporte,1 a 5,1,Superior no universitaria,0,0,7.8788296070477175
 Castellano,13.0,55.0,4.0,Urbano,Lima Metropolitana,Servicios,51 a mas,1,Secundaria,0,0,7.842589021639166
 Castellano,32.0,34.0,3.0,Urbano,Lima Metropolitana,Construccion,1 a 5,0,Superior no universitaria,1,0,8.111391026510812
+Castellano,0.0,66.0,4.0,Urbano,Sierra,Comercio,1 a 5,0,Superior universitaria,0,0,6.718759499029054
 Castellano,8.0,41.0,3.0,Urbano,Lima Metropolitana,Servicios,51 a mas,1,Superior universitaria,1,0,7.874636458304789
 Castellano,25.0,33.0,3.0,Urbano,Lima Metropolitana,Manufactura,51 a mas,1,Primaria,0,0,7.396249400541535
 Quechua,0.0,53.0,3.0,Urbano,Lima Metropolitana,Comercio,1 a 5,0,Secundaria,0,0,6.959483978567086
@@ -2227,6 +2237,7 @@ Castellano,51.0,30.0,3.0,Urbano,Lima Metropolitana,Transporte,6 a 10,0,Primaria,
 Castellano,11.0,55.0,5.0,Urbano,Lima Metropolitana,Manufactura,51 a mas,1,Secundaria,0,0,7.437318256960008
 Quechua,19.0,53.0,5.0,Urbano,Sierra,Transporte,1 a 5,0,Secundaria,1,0,7.19907323359624
 Castellano,18.0,34.0,7.0,Urbano,Costa,Manufactura,1 a 5,0,Secundaria,0,1,6.88356504018092
+Castellano,0.0,34.0,3.0,Urbano,Sierra,Servicios,51 a mas,0,Superior no universitaria,0,0,7.4314240750008596
 Castellano,20.0,50.0,2.0,Urbano,Lima Metropolitana,Transporte,1 a 5,0,Superior universitaria,1,0,7.561095574623695
 Castellano,22.0,33.0,5.0,Rural,Selva,Comercio,1 a 5,0,Secundaria,0,0,7.018670339553292
 Quechua,20.0,55.0,2.0,Urbano,Lima Metropolitana,Servicios,1 a 5,0,Secundaria,1,0,6.795694589428627
@@ -2244,6 +2255,7 @@ Castellano,15.0,56.0,3.0,Urbano,Lima Metropolitana,Construccion,11 a 50,0,Superi
 Quechua,47.0,41.0,7.0,Rural,Sierra,Agropecuario,1 a 5,0,Sin nivel,1,0,5.60609614069894
 Quechua,2.0,56.0,4.0,Urbano,Sierra,Manufactura,51 a mas,1,Superior universitaria,0,0,8.126432442375002
 Castellano,4.0,33.0,3.0,Urbano,Costa,Construccion,6 a 10,0,Secundaria,1,0,7.294438438724116
+Castellano,0.0,38.0,1.0,Urbano,Sierra,Comercio,1 a 5,0,Superior no universitaria,0,1,6.817009665675392
 Castellano,48.0,32.0,8.0,Rural,Sierra,Comercio,1 a 5,0,Primaria,0,1,6.648401478517214
 Castellano,18.0,31.0,4.0,Rural,Costa,Comercio,1 a 5,0,Secundaria,0,0,6.79079440525799
 Castellano,23.0,48.0,6.0,Urbano,Lima Metropolitana,Transporte,1 a 5,1,Superior no universitaria,0,0,7.382068359190955
@@ -2358,6 +2370,7 @@ Castellano,24.0,68.0,5.0,Urbano,Lima Metropolitana,Servicios,51 a mas,1,Superior
 Quechua,41.0,43.0,7.0,Rural,Sierra,Agropecuario,1 a 5,0,Secundaria,0,1,6.88850110125999
 Castellano,40.0,44.0,6.0,Urbano,Sierra,Comercio,1 a 5,0,Superior no universitaria,0,0,7.807371765067898
 Quechua,4.0,25.0,3.0,Urbano,Sierra,Comercio,1 a 5,0,Primaria,1,0,6.476541500851195
+Castellano,0.0,53.0,4.0,Urbano,Lima Metropolitana,Transporte,51 a mas,1,Superior universitaria,0,0,7.476279837147182
 Castellano,3.0,35.0,2.0,Urbano,Selva,Manufactura,11 a 50,1,Superior universitaria,0,1,7.254206134599545
 Castellano,0.0,51.0,6.0,Urbano,Costa,Manufactura,6 a 10,0,Superior universitaria,0,0,8.0151522028425
 Castellano,19.0,53.0,6.0,Urbano,Sierra,Transporte,1 a 5,0,Superior universitaria,0,1,8.05169778484652
@@ -2451,6 +2464,7 @@ Castellano,58.0,42.0,3.0,Urbano,Lima Metropolitana,Agropecuario,51 a mas,1,Secun
 Quechua,4.0,40.0,4.0,Urbano,Lima Metropolitana,Comercio,1 a 5,0,Secundaria,1,1,5.913286766043958
 Castellano,32.0,47.0,3.0,Urbano,Lima Metropolitana,Servicios,51 a mas,1,Superior no universitaria,0,1,7.552326522424397
 Quechua,21.0,40.0,5.0,Urbano,Sierra,Construccion,1 a 5,0,Secundaria,1,0,6.850570982454293
+Quechua,0.0,32.0,2.0,Urbano,Sierra,Comercio,11 a 50,0,Superior universitaria,0,0,5.9714914052750245
 Castellano,19.0,30.0,1.0,Urbano,Costa,Servicios,1 a 5,1,Secundaria,0,1,7.132265895436841
 Castellano,34.0,25.0,2.0,Rural,Costa,Agropecuario,1 a 5,0,Primaria,1,0,5.283761948538838
 Castellano,6.0,31.0,5.0,Urbano,Selva,Comercio,1 a 5,0,Superior universitaria,1,1,5.940408066783031
@@ -2506,6 +2520,7 @@ Castellano,13.0,68.0,3.0,Urbano,Selva,Servicios,51 a mas,1,Secundaria,1,0,7.9473
 Castellano,25.0,23.0,1.0,Urbano,Sierra,Manufactura,51 a mas,1,Superior universitaria,0,1,8.227046751570656
 Castellano,9.0,61.0,4.0,Urbano,Lima Metropolitana,Servicios,11 a 50,1,Superior universitaria,0,0,7.853779555111115
 Quechua,2.0,34.0,5.0,Urbano,Costa,Construccion,51 a mas,1,Superior no universitaria,1,0,7.447220836357222
+Castellano,0.0,40.0,5.0,Urbano,Lima Metropolitana,Manufactura,6 a 10,0,Superior universitaria,1,0,6.772050096816762
 Castellano,25.0,39.0,3.0,Rural,Costa,Servicios,6 a 10,0,Secundaria,0,0,6.276154648073708
 Castellano,16.0,49.0,6.0,Urbano,Costa,Construccion,1 a 5,0,Secundaria,0,0,6.901696964398173
 Castellano,30.0,35.0,2.0,Urbano,Sierra,Servicios,1 a 5,1,Secundaria,0,0,8.270875686265477
@@ -2643,6 +2658,7 @@ Castellano,7.0,55.0,4.0,Urbano,Costa,Comercio,1 a 5,1,Superior no universitaria,
 Castellano,53.0,37.0,1.0,Urbano,Costa,Comercio,1 a 5,0,Secundaria,1,1,6.255250876884208
 Castellano,18.0,24.0,6.0,Urbano,Costa,Transporte,1 a 5,0,Secundaria,1,0,5.572382143040633
 Castellano,27.0,44.0,3.0,Urbano,Selva,Servicios,11 a 50,0,Secundaria,0,0,8.038699221013509
+Castellano,0.0,42.0,5.0,Urbano,Lima Metropolitana,Manufactura,1 a 5,0,Superior universitaria,0,0,7.1113489710516316
 Quechua,24.0,36.0,2.0,Urbano,Sierra,Transporte,1 a 5,0,Sin nivel,0,0,5.596716802341013
 Castellano,3.0,35.0,7.0,Urbano,Lima Metropolitana,Transporte,11 a 50,0,Superior universitaria,0,0,6.775297595439944
 Castellano,35.0,33.0,6.0,Urbano,Lima Metropolitana,Servicios,51 a mas,1,Secundaria,1,0,7.5628838236044
@@ -2935,6 +2951,7 @@ Castellano,7.0,20.0,1.0,Urbano,Costa,Servicios,1 a 5,0,Secundaria,0,1,6.88618428
 Castellano,33.0,50.0,4.0,Urbano,Costa,Servicios,51 a mas,1,Superior no universitaria,1,0,7.046629871256879
 Castellano,7.0,47.0,5.0,Urbano,Costa,Transporte,1 a 5,0,Secundaria,0,0,6.288063000229032
 Otra lengua originaria,0.0,34.0,5.0,Urbano,Sierra,Servicios,11 a 50,0,Secundaria,0,0,6.890812558251825
+Castellano,0.0,5.0,3.0,Urbano,Lima Metropolitana,Comercio,11 a 50,1,Superior universitaria,0,0,7.044451657749816
 Castellano,6.0,25.0,4.0,Rural,Sierra,Comercio,1 a 5,0,Secundaria,1,0,6.088750047408832
 Castellano,29.0,44.0,5.0,Urbano,Lima Metropolitana,Manufactura,11 a 50,1,Secundaria,1,0,7.45591136897134
 Castellano,14.0,37.0,3.0,Rural,Sierra,Transporte,1 a 5,0,Secundaria,1,0,6.315303750502855
@@ -3117,6 +3134,7 @@ Castellano,5.0,23.0,7.0,Urbano,Costa,Transporte,1 a 5,0,Secundaria,1,0,5.9269260
 Castellano,10.0,54.0,5.0,Urbano,Costa,Servicios,51 a mas,1,Superior universitaria,1,0,8.184466332104623
 Castellano,13.0,43.0,4.0,Urbano,Lima Metropolitana,Transporte,1 a 5,1,Superior universitaria,0,1,9.23951754800965
 Aimara,4.0,48.0,5.0,Rural,Sierra,Agropecuario,1 a 5,0,Primaria,0,0,5.606059386127586
+Castellano,0.0,33.0,3.0,Urbano,Lima Metropolitana,Construccion,11 a 50,1,Superior universitaria,1,0,7.635641993345979
 Castellano,27.0,66.0,6.0,Urbano,Lima Metropolitana,Transporte,51 a mas,1,Secundaria,0,0,7.3768585029847085
 Castellano,0.0,38.0,3.0,Rural,Costa,Agropecuario,1 a 5,0,Superior universitaria,0,0,7.450753761094122
 Castellano,3.0,48.0,6.0,Rural,Sierra,Agropecuario,1 a 5,0,Secundaria,0,0,5.569946273677569
@@ -3312,6 +3330,7 @@ Castellano,0.0,28.0,6.0,Rural,Selva,Agropecuario,1 a 5,0,Secundaria,1,0,6.025141
 Castellano,20.0,48.0,1.0,Urbano,Sierra,Comercio,1 a 5,0,Secundaria,1,1,6.81916447353361
 Quechua,9.0,21.0,5.0,Rural,Sierra,Agropecuario,1 a 5,0,Secundaria,0,0,6.028904830081827
 Castellano,3.0,35.0,5.0,Urbano,Costa,Construccion,1 a 5,1,Secundaria,1,0,7.401780564069782
+Castellano,0.0,58.0,4.0,Urbano,Lima Metropolitana,Agropecuario,1 a 5,1,Superior no universitaria,0,0,6.70721679700162
 Quechua,28.0,41.0,6.0,Urbano,Lima Metropolitana,Servicios,1 a 5,0,Secundaria,0,1,7.47099876457262
 Castellano,31.0,35.0,3.0,Urbano,Costa,Servicios,1 a 5,0,Secundaria,0,0,7.077751186085455
 Castellano,20.0,38.0,5.0,Rural,Sierra,Servicios,11 a 50,0,Superior universitaria,0,0,6.540856824022789
@@ -3621,6 +3640,7 @@ Castellano,23.0,51.0,4.0,Urbano,Lima Metropolitana,Agropecuario,1 a 5,0,Sin nive
 Castellano,49.0,49.0,4.0,Urbano,Lima Metropolitana,Manufactura,6 a 10,0,Primaria,0,1,7.15029353126464
 Castellano,23.0,50.0,6.0,Urbano,Sierra,Comercio,1 a 5,0,Secundaria,0,0,7.856397027740618
 Castellano,31.0,60.0,5.0,Rural,Costa,Agropecuario,1 a 5,0,Primaria,0,0,5.901238919034426
+Castellano,0.0,37.0,3.0,Urbano,Lima Metropolitana,Construccion,1 a 5,0,Superior universitaria,1,0,6.506755187833131
 Quechua,25.0,42.0,5.0,Rural,Selva,Agropecuario,1 a 5,0,Primaria,1,0,6.182498044503958
 Quechua,46.0,37.0,3.0,Urbano,Sierra,Manufactura,1 a 5,0,Primaria,0,1,6.722316869846576
 Castellano,30.0,35.0,5.0,Urbano,Sierra,Servicios,1 a 5,0,Secundaria,0,0,7.462840820831028
@@ -3733,6 +3753,7 @@ Castellano,21.0,24.0,1.0,Urbano,Sierra,Agropecuario,1 a 5,0,Secundaria,1,1,6.221
 Castellano,31.0,37.0,5.0,Urbano,Costa,Servicios,1 a 5,0,Secundaria,0,1,6.5507374191115995
 Castellano,28.0,58.0,4.0,Urbano,Selva,Agropecuario,1 a 5,0,Primaria,1,0,6.337480384071084
 Quechua,21.0,53.0,5.0,Rural,Sierra,Servicios,11 a 50,0,Secundaria,1,0,6.739170933157276
+Castellano,0.0,42.0,4.0,Urbano,Lima Metropolitana,Manufactura,51 a mas,1,Superior universitaria,0,0,7.740616574686581
 Castellano,15.0,49.0,4.0,Rural,Sierra,Agropecuario,1 a 5,0,Secundaria,1,0,5.583872177983643
 Quechua,3.0,24.0,3.0,Rural,Sierra,Comercio,1 a 5,0,Superior no universitaria,0,0,6.293382309586417
 Castellano,10.0,41.0,2.0,Urbano,Selva,Servicios,1 a 5,0,Secundaria,1,0,7.863639731356759
@@ -4139,6 +4160,7 @@ Aimara,28.0,44.0,5.0,Rural,Sierra,Agropecuario,1 a 5,0,Secundaria,0,0,6.44922161
 Castellano,25.0,31.0,7.0,Urbano,Selva,Servicios,1 a 5,0,Secundaria,0,0,7.083320731279084
 Quechua,0.0,33.0,8.0,Rural,Sierra,Agropecuario,1 a 5,0,Secundaria,0,0,5.8631481043925335
 Castellano,39.0,18.0,5.0,Urbano,Costa,Construccion,1 a 5,0,Secundaria,1,0,6.625697361280578
+Castellano,0.0,55.0,6.0,Urbano,Costa,Transporte,1 a 5,0,Superior universitaria,0,0,7.816130767806478
 Castellano,21.0,66.0,8.0,Rural,Sierra,Comercio,1 a 5,0,Primaria,0,1,6.813510531403275
 Castellano,31.0,47.0,3.0,Urbano,Costa,Construccion,6 a 10,0,Secundaria,1,0,7.253562381283383
 Quechua,18.0,4.0,1.0,Urbano,Sierra,Construccion,1 a 5,0,Secundaria,1,1,5.792220611118078
@@ -4906,6 +4928,7 @@ Castellano,30.0,32.0,6.0,Rural,Selva,Agropecuario,1 a 5,0,Secundaria,0,1,6.45813
 Castellano,8.0,44.0,8.0,Rural,Selva,Agropecuario,1 a 5,0,Primaria,1,0,4.926673806915383
 Castellano,33.0,34.0,5.0,Urbano,Sierra,Construccion,11 a 50,0,Secundaria,1,1,8.226378216546612
 Castellano,0.0,45.0,6.0,Urbano,Lima Metropolitana,Agropecuario,1 a 5,0,Superior universitaria,1,0,6.596012727434834
+Castellano,0.0,34.0,3.0,Urbano,Selva,Construccion,1 a 5,0,Superior no universitaria,0,0,6.6436595163364975
 Quechua,41.0,41.0,3.0,Urbano,Costa,Servicios,1 a 5,0,Sin nivel,1,0,5.304249735201145
 Castellano,43.0,41.0,10.0,Urbano,Costa,Comercio,1 a 5,1,Superior universitaria,0,1,8.523570811096903
 Quechua,20.0,56.0,3.0,Urbano,Sierra,Manufactura,51 a mas,1,Secundaria,0,0,6.676604757266011
@@ -4931,6 +4954,7 @@ Castellano,10.0,25.0,2.0,Urbano,Costa,Comercio,51 a mas,1,Superior no universita
 Castellano,30.0,38.0,2.0,Urbano,Lima Metropolitana,Comercio,1 a 5,0,Secundaria,0,1,6.7408620904654
 Castellano,0.0,28.0,5.0,Urbano,Selva,Comercio,1 a 5,0,Superior universitaria,0,0,7.1945644705842495
 Castellano,10.0,33.0,6.0,Urbano,Sierra,Comercio,1 a 5,0,Secundaria,1,0,6.817546067091654
+Otra lengua originaria,0.0,46.0,3.0,Urbano,Selva,Comercio,6 a 10,0,Superior no universitaria,0,0,7.255668954852268
 Quechua,0.0,38.0,2.0,Urbano,Selva,Servicios,51 a mas,1,Secundaria,0,0,6.627141500513377
 Castellano,21.0,58.0,5.0,Urbano,Lima Metropolitana,Comercio,6 a 10,1,Superior universitaria,0,0,8.67085975407769
 Castellano,1.0,63.0,2.0,Urbano,Selva,Comercio,6 a 10,1,Superior no universitaria,0,0,6.79398169472227
@@ -5003,6 +5027,7 @@ Castellano,39.0,47.0,3.0,Urbano,Lima Metropolitana,Comercio,1 a 5,0,Superior no 
 Castellano,3.0,55.0,5.0,Urbano,Sierra,Comercio,6 a 10,1,Superior universitaria,1,0,6.672627705265246
 Castellano,24.0,51.0,4.0,Rural,Costa,Agropecuario,1 a 5,0,Secundaria,0,0,6.770755019647435
 Castellano,11.0,8.0,4.0,Urbano,Lima Metropolitana,Servicios,1 a 5,0,Secundaria,1,0,6.654577687518735
+Quechua,0.0,30.0,3.0,Urbano,Sierra,Servicios,1 a 5,0,Superior universitaria,0,0,6.877770185891559
 Castellano,44.0,38.0,8.0,Urbano,Costa,Servicios,51 a mas,1,Secundaria,0,0,7.7527905817150815
 Castellano,17.0,23.0,7.0,Urbano,Costa,Servicios,1 a 5,0,Secundaria,1,0,6.697034247666484
 Castellano,32.0,51.0,7.0,Urbano,Lima Metropolitana,Construccion,11 a 50,0,Primaria,0,0,6.96488202565402
@@ -5127,6 +5152,7 @@ Quechua,15.0,29.0,2.0,Urbano,Costa,Comercio,1 a 5,0,Secundaria,1,0,9.23442109008
 Castellano,21.0,46.0,6.0,Urbano,Lima Metropolitana,Construccion,51 a mas,1,Secundaria,1,0,8.383085632839986
 Castellano,17.0,36.0,4.0,Urbano,Lima Metropolitana,Manufactura,1 a 5,0,Secundaria,0,0,7.420261489770325
 Castellano,42.0,61.0,4.0,Urbano,Lima Metropolitana,Transporte,6 a 10,1,Superior universitaria,0,1,7.4916677823356554
+Castellano,0.0,36.0,7.0,Urbano,Costa,Comercio,1 a 5,0,Superior universitaria,0,0,6.49402611745551
 Quechua,34.0,31.0,8.0,Urbano,Sierra,Transporte,1 a 5,0,Primaria,1,0,6.7439060532678825
 Quechua,19.0,47.0,6.0,Rural,Sierra,Servicios,51 a mas,1,Secundaria,0,1,7.618624492529698
 Castellano,20.0,51.0,1.0,Urbano,Lima Metropolitana,Servicios,1 a 5,0,Superior universitaria,1,1,7.698541743059155
@@ -5134,6 +5160,7 @@ Castellano,11.0,38.0,4.0,Urbano,Costa,Transporte,1 a 5,1,Secundaria,0,0,7.180808
 Castellano,0.0,44.0,3.0,Urbano,Lima Metropolitana,Comercio,1 a 5,0,Secundaria,0,0,6.588926477533519
 Castellano,0.0,46.0,3.0,Urbano,Costa,Servicios,1 a 5,0,Superior universitaria,0,0,7.23700147051161
 Castellano,4.0,40.0,8.0,Urbano,Lima Metropolitana,Agropecuario,1 a 5,0,Secundaria,0,0,6.899229033637684
+Castellano,0.0,34.0,4.0,Urbano,Costa,Servicios,11 a 50,1,Superior universitaria,1,0,6.950690239616395
 Aimara,19.0,42.0,2.0,Urbano,Selva,Transporte,6 a 10,0,Secundaria,1,0,6.560280738377999
 Quechua,49.0,43.0,4.0,Urbano,Sierra,Comercio,1 a 5,0,Primaria,0,0,6.171533568848643
 Castellano,47.0,28.0,4.0,Urbano,Lima Metropolitana,Manufactura,6 a 10,0,Secundaria,0,0,7.673957734947816
@@ -5320,6 +5347,7 @@ Castellano,8.0,54.0,5.0,Rural,Costa,Comercio,1 a 5,0,Superior no universitaria,1
 Castellano,19.0,33.0,4.0,Urbano,Lima Metropolitana,Manufactura,1 a 5,0,Secundaria,1,0,6.324556075569717
 Castellano,53.0,41.0,4.0,Urbano,Costa,Comercio,1 a 5,0,Primaria,0,1,6.385615895315873
 Castellano,7.0,38.0,3.0,Urbano,Lima Metropolitana,Comercio,1 a 5,0,Superior no universitaria,1,0,7.544649517991284
+Castellano,0.0,52.0,2.0,Urbano,Lima Metropolitana,Comercio,51 a mas,1,Superior universitaria,0,0,7.284210300943208
 Castellano,19.0,52.0,5.0,Urbano,Lima Metropolitana,Servicios,6 a 10,0,Secundaria,0,0,7.3480210899639165
 Castellano,36.0,56.0,4.0,Urbano,Lima Metropolitana,Comercio,11 a 50,1,Secundaria,0,1,8.025800845699639
 Castellano,19.0,51.0,4.0,Urbano,Costa,Manufactura,1 a 5,0,Secundaria,0,0,7.343141583206179
@@ -5348,6 +5376,7 @@ Castellano,14.0,56.0,6.0,Rural,Sierra,Agropecuario,1 a 5,0,Secundaria,1,0,6.8875
 Castellano,19.0,35.0,2.0,Urbano,Costa,Transporte,11 a 50,0,Secundaria,1,1,6.132790483198417
 Castellano,10.0,14.0,3.0,Urbano,Costa,Comercio,1 a 5,1,Superior no universitaria,1,0,6.041658487427231
 Castellano,0.0,41.0,4.0,Rural,Sierra,Agropecuario,1 a 5,0,Secundaria,0,0,6.066108090103747
+Castellano,0.0,39.0,6.0,Urbano,Selva,Comercio,1 a 5,0,Superior universitaria,0,0,7.200230844267984
 Castellano,28.0,31.0,5.0,Urbano,Lima Metropolitana,Manufactura,1 a 5,0,Secundaria,1,1,6.470814983538951
 Castellano,12.0,33.0,3.0,Urbano,Lima Metropolitana,Servicios,1 a 5,1,Secundaria,0,0,7.2476573413065415
 Castellano,20.0,38.0,4.0,Urbano,Lima Metropolitana,Construccion,1 a 5,0,Secundaria,0,0,6.515319913882724
@@ -5408,10 +5437,12 @@ Otra lengua originaria,22.0,38.0,5.0,Rural,Selva,Comercio,1 a 5,0,Primaria,1,0,6
 Castellano,22.0,57.0,6.0,Urbano,Selva,Servicios,1 a 5,0,Secundaria,0,0,7.094500370835871
 Castellano,13.0,58.0,3.0,Urbano,Costa,Servicios,1 a 5,1,Secundaria,0,0,7.851482173542095
 Castellano,4.0,58.0,5.0,Urbano,Costa,Transporte,11 a 50,0,Secundaria,0,0,6.274121514843236
+Castellano,0.0,41.0,2.0,Urbano,Selva,Servicios,1 a 5,0,Superior universitaria,1,0,6.844325476322354
 Castellano,34.0,36.0,3.0,Urbano,Sierra,Manufactura,51 a mas,1,Superior universitaria,1,0,7.419728244300011
 Quechua,8.0,59.0,4.0,Rural,Sierra,Transporte,1 a 5,0,Secundaria,0,0,6.262769493529209
 Quechua,13.0,33.0,2.0,Rural,Sierra,Agropecuario,1 a 5,0,Secundaria,0,1,7.364033899734329
 Castellano,19.0,20.0,2.0,Urbano,Costa,Manufactura,6 a 10,0,Secundaria,1,1,6.615007061930175
+Castellano,0.0,39.0,4.0,Urbano,Lima Metropolitana,Comercio,1 a 5,0,Superior universitaria,1,0,6.9718562043886605
 Quechua,32.0,12.0,5.0,Rural,Sierra,Agropecuario,1 a 5,0,Primaria,1,0,6.470520827184988
 Castellano,10.0,37.0,1.0,Urbano,Costa,Transporte,1 a 5,0,Superior no universitaria,0,1,6.8032610546522685
 Castellano,22.0,30.0,3.0,Urbano,Lima Metropolitana,Comercio,1 a 5,1,Secundaria,1,0,6.752795938943994
@@ -5429,6 +5460,7 @@ Otra lengua originaria,16.0,39.0,3.0,Urbano,Selva,Transporte,1 a 5,0,Secundaria,
 Aimara,9.0,39.0,6.0,Rural,Sierra,Transporte,1 a 5,0,Primaria,1,0,6.182911011678937
 Castellano,7.0,67.0,3.0,Urbano,Sierra,Servicios,11 a 50,1,Superior no universitaria,0,1,7.7646441411736795
 Castellano,38.0,30.0,3.0,Rural,Sierra,Transporte,1 a 5,0,Primaria,1,1,6.670297262819869
+Castellano,0.0,43.0,9.0,Urbano,Lima Metropolitana,Manufactura,6 a 10,1,Superior universitaria,0,0,7.630058267971168
 Castellano,8.0,45.0,3.0,Urbano,Lima Metropolitana,Servicios,51 a mas,1,Superior universitaria,1,0,7.05956608057107
 Quechua,18.0,36.0,3.0,Urbano,Sierra,Servicios,51 a mas,0,Secundaria,1,1,6.459246961281008
 Castellano,14.0,39.0,6.0,Rural,Sierra,Manufactura,51 a mas,1,Superior universitaria,0,0,8.321757215316595
@@ -5503,6 +5535,7 @@ Castellano,36.0,27.0,3.0,Rural,Sierra,Manufactura,1 a 5,0,Primaria,0,1,6.7076444
 Castellano,52.0,41.0,7.0,Rural,Costa,Agropecuario,1 a 5,0,Primaria,0,0,6.16350425977098
 Castellano,11.0,34.0,1.0,Urbano,Selva,Comercio,11 a 50,0,Secundaria,0,1,6.799468263074466
 Quechua,44.0,39.0,4.0,Rural,Sierra,Agropecuario,1 a 5,0,Sin nivel,0,0,6.1870930063815495
+Castellano,0.0,49.0,3.0,Urbano,Lima Metropolitana,Manufactura,11 a 50,0,Superior universitaria,0,0,7.3993002192156005
 Castellano,19.0,40.0,3.0,Urbano,Lima Metropolitana,Transporte,1 a 5,1,Superior no universitaria,0,1,7.142258069162437
 Castellano,0.0,41.0,3.0,Urbano,Lima Metropolitana,Transporte,51 a mas,0,Superior no universitaria,1,0,6.746588376260579
 Quechua,30.0,46.0,1.0,Rural,Sierra,Agropecuario,1 a 5,0,Superior no universitaria,1,1,6.860590293494136
@@ -5889,6 +5922,7 @@ Castellano,10.0,42.0,5.0,Urbano,Selva,Comercio,6 a 10,0,Secundaria,1,0,5.7394069
 Quechua,11.0,44.0,3.0,Rural,Sierra,Transporte,6 a 10,0,Superior no universitaria,0,0,8.280183954240389
 Castellano,0.0,36.0,5.0,Urbano,Costa,Servicios,1 a 5,0,Secundaria,0,0,6.243001172923409
 Quechua,13.0,46.0,3.0,Urbano,Costa,Comercio,1 a 5,0,Primaria,0,0,6.336152938500535
+Castellano,0.0,69.0,5.0,Urbano,Costa,Servicios,11 a 50,0,Superior universitaria,0,0,7.204030325851937
 Castellano,48.0,37.0,1.0,Urbano,Sierra,Transporte,1 a 5,0,Secundaria,1,1,6.481209527262734
 Castellano,31.0,50.0,2.0,Urbano,Sierra,Comercio,1 a 5,1,Secundaria,1,1,7.107777582465452
 Castellano,30.0,52.0,4.0,Rural,Costa,Manufactura,1 a 5,0,Primaria,0,0,5.8654477065244945
@@ -6406,6 +6440,8 @@ Castellano,11.0,40.0,2.0,Urbano,Lima Metropolitana,Comercio,1 a 5,1,Superior uni
 Quechua,25.0,41.0,7.0,Rural,Sierra,Agropecuario,1 a 5,0,Secundaria,0,0,7.037739136538493
 Quechua,42.0,57.0,3.0,Urbano,Sierra,Comercio,51 a mas,1,Primaria,0,0,6.802872427002628
 Castellano,45.0,45.0,5.0,Urbano,Lima Metropolitana,Servicios,1 a 5,0,Secundaria,0,0,7.476902639665317
+Castellano,0.0,55.0,3.0,Urbano,Sierra,Servicios,51 a mas,0,Superior universitaria,0,0,7.388952278069054
+Castellano,0.0,42.0,1.0,Urbano,Costa,Transporte,6 a 10,0,Superior universitaria,0,1,6.316731379887034
 Otra lengua originaria,37.0,48.0,3.0,Rural,Selva,Agropecuario,1 a 5,0,Sin nivel,1,1,4.8588041443003
 Castellano,6.0,48.0,4.0,Urbano,Lima Metropolitana,Transporte,1 a 5,0,Superior universitaria,0,1,6.850062604803488
 Castellano,30.0,53.0,3.0,Urbano,Selva,Comercio,1 a 5,0,Primaria,1,0,6.327115017600452
@@ -6782,7 +6818,6 @@ Castellano,17.0,48.0,3.0,Urbano,Selva,Transporte,1 a 5,1,Superior universitaria,
 Quechua,36.0,57.0,5.0,Rural,Sierra,Comercio,1 a 5,1,Secundaria,0,0,8.049500489918909
 Castellano,0.0,41.0,7.0,Urbano,Lima Metropolitana,Comercio,1 a 5,0,Superior universitaria,0,0,6.97836284614609
 Quechua,9.0,53.0,4.0,Urbano,Lima Metropolitana,Servicios,51 a mas,1,Superior no universitaria,0,0,7.801158068867902
-Castellano,0.0,55.0,1.0,Urbano,Lima Metropolitana,Servicios,1 a 5,0,Secundaria,0,1,7.022440187060281
 Castellano,48.0,24.0,4.0,Urbano,Sierra,Servicios,6 a 10,0,Secundaria,0,1,6.142273936751439
 Castellano,13.0,44.0,5.0,Urbano,Costa,Servicios,11 a 50,0,Primaria,1,0,7.298796866424577
 Castellano,24.0,24.0,5.0,Urbano,Lima Metropolitana,Agropecuario,1 a 5,0,Superior no universitaria,1,0,7.040238622595108
@@ -6871,6 +6906,7 @@ Castellano,0.0,51.0,2.0,Urbano,Costa,Servicios,51 a mas,1,Superior universitaria
 Castellano,30.0,26.0,4.0,Urbano,Lima Metropolitana,Servicios,1 a 5,0,Secundaria,0,1,7.037256059592509
 Castellano,32.0,50.0,7.0,Urbano,Sierra,Manufactura,6 a 10,0,Superior universitaria,1,1,7.546456833352361
 Castellano,34.0,33.0,5.0,Urbano,Lima Metropolitana,Agropecuario,1 a 5,0,Superior no universitaria,1,0,7.336207481069637
+Castellano,0.0,38.0,3.0,Urbano,Sierra,Comercio,11 a 50,0,Superior no universitaria,1,0,5.841600499862562
 Castellano,20.0,47.0,7.0,Urbano,Lima Metropolitana,Comercio,51 a mas,1,Secundaria,0,0,7.4801688251474205
 Castellano,0.0,30.0,6.0,Rural,Costa,Comercio,6 a 10,0,Secundaria,1,0,6.350484239973178
 Castellano,25.0,34.0,3.0,Urbano,Lima Metropolitana,Servicios,6 a 10,0,Superior universitaria,1,0,7.261646351544253
@@ -6944,6 +6980,7 @@ Castellano,5.0,43.0,4.0,Urbano,Lima Metropolitana,Comercio,1 a 5,0,Secundaria,1,
 Castellano,28.0,34.0,5.0,Urbano,Lima Metropolitana,Servicios,51 a mas,1,Secundaria,0,0,7.896727537548829
 Castellano,42.0,34.0,3.0,Rural,Sierra,Comercio,1 a 5,0,Primaria,0,1,6.012345024687337
 Castellano,27.0,38.0,4.0,Urbano,Lima Metropolitana,Servicios,51 a mas,1,Superior no universitaria,1,1,7.7790988528701375
+Castellano,0.0,55.0,4.0,Urbano,Costa,Servicios,1 a 5,0,Superior no universitaria,0,0,6.849532769781715
 Castellano,15.0,40.0,5.0,Urbano,Costa,Servicios,51 a mas,1,Secundaria,1,0,7.232299516166484
 Castellano,8.0,29.0,2.0,Urbano,Lima Metropolitana,Manufactura,51 a mas,1,Superior no universitaria,1,0,6.66590025484612
 Castellano,43.0,49.0,2.0,Urbano,Costa,Comercio,11 a 50,1,Superior universitaria,0,1,7.8547342721061835
@@ -6961,6 +6998,7 @@ Castellano,22.0,58.0,2.0,Urbano,Costa,Comercio,11 a 50,1,Superior no universitar
 Castellano,16.0,31.0,6.0,Urbano,Lima Metropolitana,Servicios,51 a mas,1,Superior no universitaria,0,0,8.26867542027021
 Castellano,17.0,33.0,2.0,Urbano,Costa,Transporte,1 a 5,0,Secundaria,1,0,6.790299689709334
 Castellano,18.0,45.0,3.0,Urbano,Lima Metropolitana,Servicios,51 a mas,1,Superior universitaria,0,0,8.444101933003122
+Castellano,0.0,41.0,8.0,Urbano,Costa,Servicios,6 a 10,0,Superior universitaria,1,1,6.608230018686515
 Castellano,21.0,58.0,7.0,Urbano,Lima Metropolitana,Construccion,11 a 50,1,Superior no universitaria,0,0,8.64781610852344
 Aimara,2.0,37.0,2.0,Urbano,Lima Metropolitana,Servicios,1 a 5,0,Secundaria,1,0,6.891930728635166
 Castellano,0.0,49.0,2.0,Urbano,Lima Metropolitana,Servicios,11 a 50,1,Secundaria,1,0,7.267204371410219
@@ -7036,6 +7074,7 @@ Castellano,7.0,50.0,5.0,Urbano,Costa,Comercio,6 a 10,0,Superior no universitaria
 Castellano,27.0,46.0,5.0,Urbano,Lima Metropolitana,Comercio,1 a 5,0,Secundaria,1,0,6.835517863937422
 Quechua,8.0,54.0,1.0,Urbano,Sierra,Construccion,1 a 5,0,Secundaria,0,1,6.931178793925725
 Castellano,10.0,30.0,5.0,Rural,Costa,Comercio,51 a mas,0,Secundaria,0,0,7.011006571792555
+Castellano,0.0,44.0,1.0,Urbano,Costa,Construccion,1 a 5,0,Superior universitaria,0,1,7.0991687124543095
 Castellano,0.0,43.0,5.0,Rural,Costa,Agropecuario,1 a 5,0,Secundaria,0,0,5.145399260123324
 Castellano,0.0,57.0,3.0,Urbano,Sierra,Servicios,51 a mas,1,Superior no universitaria,1,0,7.49045681427832
 Castellano,32.0,36.0,2.0,Urbano,Selva,Servicios,1 a 5,0,Secundaria,1,1,6.849076887031101
@@ -7161,6 +7200,7 @@ Otra lengua originaria,38.0,27.0,5.0,Urbano,Selva,Transporte,1 a 5,0,Secundaria,
 Castellano,17.0,28.0,4.0,Rural,Sierra,Agropecuario,1 a 5,0,Secundaria,0,0,6.454065846586955
 Quechua,20.0,41.0,5.0,Urbano,Sierra,Servicios,11 a 50,0,Superior no universitaria,1,1,6.179291753294624
 Castellano,23.0,50.0,6.0,Urbano,Lima Metropolitana,Agropecuario,1 a 5,0,Secundaria,1,0,5.848402164266144
+Castellano,0.0,59.0,8.0,Urbano,Selva,Servicios,51 a mas,1,Superior universitaria,0,0,7.183521640485955
 Castellano,23.0,49.0,2.0,Urbano,Sierra,Servicios,6 a 10,0,Secundaria,0,1,6.192362489474872
 Castellano,26.0,38.0,6.0,Urbano,Lima Metropolitana,Construccion,6 a 10,0,Superior no universitaria,1,0,7.424487424852196
 Castellano,1.0,61.0,3.0,Urbano,Lima Metropolitana,Transporte,1 a 5,1,Superior no universitaria,0,0,6.4731187935736925
@@ -7228,6 +7268,7 @@ Castellano,4.0,39.0,3.0,Urbano,Lima Metropolitana,Transporte,1 a 5,1,Superior no
 Castellano,18.0,9.0,7.0,Rural,Selva,Agropecuario,1 a 5,0,Superior universitaria,0,1,5.6297411669470225
 Castellano,16.0,51.0,3.0,Urbano,Lima Metropolitana,Servicios,51 a mas,1,Superior no universitaria,0,0,7.3261037062544085
 Castellano,14.0,40.0,1.0,Urbano,Lima Metropolitana,Servicios,11 a 50,1,Superior universitaria,1,1,8.453390399563489
+Castellano,0.0,58.0,2.0,Urbano,Sierra,Transporte,1 a 5,0,Superior universitaria,0,0,6.018325538771608
 Castellano,1.0,39.0,7.0,Rural,Sierra,Comercio,1 a 5,0,Primaria,0,0,5.8652208205337315
 Castellano,0.0,40.0,4.0,Urbano,Costa,Comercio,1 a 5,0,Superior universitaria,0,0,7.184795931833923
 Castellano,54.0,26.0,3.0,Urbano,Costa,Comercio,1 a 5,0,Sin nivel,1,0,5.922489532604451
@@ -7235,6 +7276,7 @@ Castellano,16.0,41.0,3.0,Urbano,Selva,Transporte,1 a 5,0,Secundaria,1,0,5.874734
 Castellano,26.0,49.0,3.0,Urbano,Lima Metropolitana,Construccion,1 a 5,1,Superior no universitaria,0,0,8.10318570083026
 Castellano,50.0,42.0,7.0,Rural,Sierra,Construccion,1 a 5,0,Primaria,0,0,6.66088240096869
 Quechua,37.0,47.0,2.0,Rural,Sierra,Transporte,1 a 5,0,Secundaria,0,1,6.5293020431207704
+Castellano,0.0,40.0,4.0,Urbano,Lima Metropolitana,Transporte,11 a 50,0,Superior universitaria,1,0,6.805002471407307
 Castellano,37.0,44.0,5.0,Urbano,Selva,Manufactura,51 a mas,0,Secundaria,0,1,7.7128194345691545
 Otra lengua originaria,24.0,41.0,2.0,Urbano,Sierra,Servicios,1 a 5,0,Primaria,0,1,6.542471960506805
 Castellano,32.0,32.0,4.0,Urbano,Lima Metropolitana,Transporte,11 a 50,0,Secundaria,0,0,8.16071822748017
@@ -7337,9 +7379,11 @@ Castellano,15.0,47.0,4.0,Urbano,Lima Metropolitana,Servicios,51 a mas,1,Superior
 Castellano,0.0,53.0,3.0,Urbano,Costa,Comercio,51 a mas,0,Superior universitaria,1,0,7.340225770318141
 Castellano,21.0,67.0,2.0,Urbano,Sierra,Construccion,1 a 5,0,Secundaria,0,0,7.6085431946380355
 Castellano,19.0,21.0,5.0,Urbano,Lima Metropolitana,Construccion,11 a 50,0,Superior universitaria,0,0,6.791614643847323
+Castellano,0.0,39.0,5.0,Rural,Selva,Servicios,51 a mas,0,Superior no universitaria,0,0,6.596586200237902
 Quechua,22.0,28.0,3.0,Rural,Sierra,Agropecuario,1 a 5,0,Primaria,0,1,5.708206009715981
 Castellano,5.0,34.0,4.0,Urbano,Costa,Comercio,1 a 5,0,Primaria,0,0,6.244593993912448
 Castellano,6.0,30.0,3.0,Rural,Sierra,Agropecuario,1 a 5,0,Secundaria,1,0,5.378929143040425
+Castellano,0.0,51.0,3.0,Urbano,Sierra,Servicios,51 a mas,1,Superior universitaria,1,0,6.848429812897322
 Castellano,25.0,44.0,2.0,Urbano,Lima Metropolitana,Servicios,11 a 50,1,Secundaria,0,0,7.700136748132472
 Castellano,3.0,51.0,2.0,Urbano,Sierra,Manufactura,1 a 5,1,Superior no universitaria,0,0,7.5357290702517
 Castellano,33.0,34.0,5.0,Urbano,Selva,Comercio,6 a 10,0,Secundaria,1,0,5.726391617517059
@@ -7471,6 +7515,7 @@ Castellano,41.0,47.0,3.0,Rural,Selva,Agropecuario,1 a 5,0,Secundaria,1,0,6.42787
 Castellano,21.0,59.0,6.0,Urbano,Lima Metropolitana,Comercio,51 a mas,0,Superior no universitaria,0,1,7.78927649640298
 Quechua,32.0,53.0,1.0,Urbano,Costa,Comercio,1 a 5,0,Secundaria,1,1,6.970861524903083
 Quechua,27.0,46.0,6.0,Rural,Sierra,Comercio,1 a 5,0,Sin nivel,0,0,5.865674541049683
+Castellano,0.0,73.0,1.0,Urbano,Lima Metropolitana,Comercio,1 a 5,0,Superior universitaria,0,1,7.394007433059959
 Castellano,5.0,42.0,5.0,Urbano,Costa,Servicios,11 a 50,0,Secundaria,1,0,6.10105858873528
 Castellano,33.0,39.0,3.0,Rural,Costa,Comercio,1 a 5,0,Sin nivel,1,0,4.97907582518849
 Castellano,38.0,36.0,1.0,Urbano,Sierra,Servicios,11 a 50,1,Secundaria,1,1,7.091234498758979
@@ -8292,6 +8337,7 @@ Castellano,36.0,49.0,2.0,Urbano,Lima Metropolitana,Comercio,11 a 50,0,Secundaria
 Castellano,23.0,48.0,3.0,Urbano,Sierra,Agropecuario,1 a 5,0,Secundaria,1,1,6.107557266094835
 Castellano,27.0,45.0,6.0,Urbano,Costa,Servicios,51 a mas,0,Secundaria,0,0,7.2837503809062705
 Castellano,44.0,39.0,3.0,Urbano,Selva,Transporte,1 a 5,0,Primaria,1,1,6.867984814743416
+Castellano,0.0,36.0,3.0,Urbano,Lima Metropolitana,Servicios,1 a 5,0,Superior universitaria,1,0,6.838726692571701
 Castellano,26.0,45.0,6.0,Rural,Sierra,Servicios,1 a 5,0,Primaria,0,0,7.152049568090931
 Castellano,13.0,42.0,3.0,Rural,Sierra,Construccion,1 a 5,1,Secundaria,1,1,7.884320453720175
 Castellano,5.0,46.0,4.0,Urbano,Lima Metropolitana,Construccion,51 a mas,1,Superior no universitaria,0,0,7.505266726751134
@@ -8362,6 +8408,7 @@ Castellano,18.0,36.0,2.0,Urbano,Sierra,Servicios,51 a mas,1,Superior universitar
 Quechua,33.0,43.0,3.0,Urbano,Sierra,Comercio,1 a 5,0,Secundaria,1,1,6.725933597229833
 Castellano,1.0,45.0,5.0,Urbano,Lima Metropolitana,Servicios,1 a 5,0,Secundaria,1,0,6.890588774060227
 Castellano,12.0,54.0,6.0,Urbano,Lima Metropolitana,Construccion,6 a 10,0,Superior no universitaria,0,0,8.336512687358365
+Castellano,0.0,29.0,3.0,Rural,Sierra,Comercio,51 a mas,0,Superior universitaria,1,0,6.910671024063034
 Castellano,10.0,50.0,2.0,Rural,Sierra,Agropecuario,1 a 5,0,Secundaria,1,0,5.875520444577156
 Castellano,52.0,51.0,6.0,Rural,Sierra,Agropecuario,1 a 5,0,Primaria,1,0,4.993556952561504
 Castellano,17.0,50.0,5.0,Urbano,Costa,Servicios,51 a mas,0,Secundaria,0,0,8.883239486750686
@@ -8941,6 +8988,7 @@ Castellano,23.0,39.0,3.0,Urbano,Lima Metropolitana,Construccion,51 a mas,1,Secun
 Castellano,42.0,54.0,7.0,Urbano,Selva,Servicios,1 a 5,0,Primaria,0,1,7.095487173468367
 Castellano,21.0,32.0,1.0,Urbano,Costa,Servicios,11 a 50,1,Superior universitaria,0,1,8.049174790300484
 Castellano,41.0,69.0,5.0,Urbano,Costa,Servicios,11 a 50,1,Primaria,1,0,6.904128710926439
+Otra lengua originaria,0.0,31.0,5.0,Urbano,Sierra,Servicios,1 a 5,0,Superior no universitaria,1,0,5.8818170778034515
 Castellano,29.0,44.0,3.0,Urbano,Lima Metropolitana,Comercio,1 a 5,0,Secundaria,0,1,7.200223380105295
 Quechua,12.0,41.0,6.0,Urbano,Sierra,Transporte,1 a 5,0,Secundaria,1,0,6.229260229754506
 Quechua,37.0,58.0,3.0,Rural,Sierra,Transporte,1 a 5,0,Sin nivel,1,0,5.272383984521532
@@ -8983,6 +9031,7 @@ Quechua,30.0,40.0,4.0,Urbano,Lima Metropolitana,Agropecuario,1 a 5,1,Secundaria,
 Castellano,25.0,11.0,5.0,Urbano,Selva,Servicios,51 a mas,1,Secundaria,1,0,6.894234280877358
 Castellano,22.0,36.0,6.0,Rural,Sierra,Agropecuario,1 a 5,0,Secundaria,0,0,5.753746552693649
 Castellano,9.0,60.0,2.0,Urbano,Sierra,Manufactura,6 a 10,0,Secundaria,0,1,7.509899490373732
+Quechua,0.0,44.0,6.0,Rural,Sierra,Agropecuario,1 a 5,0,Superior no universitaria,0,0,6.64204341755915
 Castellano,28.0,40.0,2.0,Urbano,Costa,Construccion,1 a 5,0,Primaria,0,0,7.053577084113974
 Castellano,24.0,38.0,7.0,Urbano,Lima Metropolitana,Comercio,1 a 5,0,Superior no universitaria,1,1,6.951351023099783
 Castellano,6.0,52.0,10.0,Urbano,Lima Metropolitana,Transporte,6 a 10,0,Superior universitaria,0,0,7.118202572835109
@@ -9052,6 +9101,7 @@ Castellano,25.0,45.0,4.0,Urbano,Lima Metropolitana,Manufactura,11 a 50,1,Secunda
 Quechua,10.0,40.0,1.0,Urbano,Sierra,Transporte,6 a 10,0,Superior universitaria,0,1,7.042058873382111
 Castellano,14.0,50.0,1.0,Urbano,Lima Metropolitana,Transporte,1 a 5,0,Secundaria,1,1,6.132877300058306
 Otra lengua originaria,1.0,51.0,4.0,Urbano,Selva,Construccion,51 a mas,0,Secundaria,1,0,6.413606487267863
+Castellano,0.0,24.0,5.0,Urbano,Lima Metropolitana,Comercio,1 a 5,0,Superior universitaria,1,0,6.569256991304899
 Quechua,37.0,41.0,3.0,Rural,Sierra,Construccion,1 a 5,0,Primaria,0,1,6.068425588244111
 Castellano,24.0,42.0,4.0,Urbano,Lima Metropolitana,Manufactura,1 a 5,0,Superior no universitaria,0,0,7.758786162958448
 Castellano,14.0,61.0,3.0,Urbano,Lima Metropolitana,Servicios,51 a mas,1,Secundaria,0,1,8.24783029354737
@@ -9223,6 +9273,7 @@ Castellano,21.0,72.0,4.0,Urbano,Costa,Agropecuario,1 a 5,0,Secundaria,0,1,6.4253
 Castellano,5.0,20.0,5.0,Urbano,Costa,Servicios,51 a mas,1,Superior no universitaria,0,0,8.515924386824016
 Castellano,18.0,13.0,2.0,Urbano,Sierra,Servicios,51 a mas,1,Superior universitaria,1,0,7.175306070136928
 Castellano,8.0,34.0,7.0,Urbano,Costa,Servicios,51 a mas,1,Secundaria,1,0,6.753111144092619
+Castellano,0.0,25.0,3.0,Rural,Sierra,Agropecuario,1 a 5,0,Superior universitaria,1,0,5.773495087067501
 Castellano,7.0,41.0,6.0,Urbano,Costa,Comercio,1 a 5,0,Primaria,0,0,6.927234324519621
 Castellano,15.0,52.0,2.0,Urbano,Lima Metropolitana,Transporte,1 a 5,0,Superior no universitaria,0,0,7.395991676488932
 Castellano,38.0,9.0,4.0,Urbano,Sierra,Comercio,1 a 5,0,Sin nivel,1,1,4.375505417683616
@@ -9421,6 +9472,7 @@ Castellano,2.0,21.0,3.0,Urbano,Lima Metropolitana,Transporte,1 a 5,0,Superior no
 Quechua,13.0,32.0,2.0,Urbano,Costa,Servicios,1 a 5,0,Secundaria,0,1,6.735304841983446
 Castellano,1.0,35.0,5.0,Urbano,Lima Metropolitana,Servicios,51 a mas,1,Secundaria,0,0,6.852253139820532
 Castellano,25.0,60.0,2.0,Urbano,Costa,Servicios,11 a 50,1,Secundaria,0,0,7.602625973438356
+Castellano,0.0,47.0,5.0,Urbano,Costa,Comercio,1 a 5,0,Superior universitaria,0,0,6.977132076759958
 Castellano,11.0,40.0,7.0,Urbano,Costa,Comercio,6 a 10,1,Superior universitaria,1,0,6.58027846198591
 Castellano,9.0,32.0,4.0,Urbano,Lima Metropolitana,Construccion,1 a 5,0,Secundaria,1,0,5.301811255802292
 Castellano,45.0,14.0,5.0,Rural,Costa,Servicios,1 a 5,0,Secundaria,1,1,6.454380618851823
@@ -9477,6 +9529,7 @@ Castellano,47.0,31.0,1.0,Urbano,Costa,Servicios,6 a 10,0,Secundaria,0,1,7.261498
 Castellano,19.0,32.0,7.0,Rural,Costa,Manufactura,11 a 50,0,Secundaria,0,0,7.342306585762985
 Castellano,34.0,25.0,3.0,Urbano,Lima Metropolitana,Servicios,1 a 5,0,Secundaria,1,0,7.143972989783618
 Castellano,33.0,47.0,6.0,Urbano,Lima Metropolitana,Servicios,1 a 5,0,Secundaria,1,0,7.415181130064768
+Castellano,0.0,44.0,5.0,Urbano,Costa,Comercio,51 a mas,1,Superior universitaria,0,0,6.810131424696033
 Castellano,15.0,16.0,4.0,Rural,Sierra,Servicios,1 a 5,0,Superior no universitaria,1,0,5.455150160574825
 Quechua,25.0,47.0,4.0,Urbano,Sierra,Transporte,1 a 5,0,Secundaria,0,0,6.847527453431651
 Castellano,34.0,43.0,6.0,Urbano,Sierra,Comercio,1 a 5,0,Secundaria,1,0,6.411949621972532
@@ -9723,6 +9776,7 @@ Quechua,39.0,53.0,2.0,Urbano,Costa,Transporte,1 a 5,0,Primaria,1,0,6.30848088203
 Castellano,24.0,41.0,2.0,Urbano,Costa,Construccion,1 a 5,0,Secundaria,0,0,7.4149222179158265
 Castellano,37.0,64.0,5.0,Urbano,Sierra,Comercio,1 a 5,0,Secundaria,1,1,7.290026817040693
 Castellano,27.0,65.0,10.0,Urbano,Sierra,Comercio,6 a 10,0,Secundaria,0,1,6.887807641172441
+Castellano,0.0,30.0,4.0,Urbano,Sierra,Transporte,51 a mas,1,Superior universitaria,1,0,8.084136923986913
 Castellano,0.0,39.0,3.0,Urbano,Sierra,Construccion,6 a 10,0,Superior universitaria,0,0,7.167061024792454
 Castellano,13.0,20.0,2.0,Rural,Sierra,Transporte,6 a 10,1,Superior no universitaria,0,0,7.881650547390934
 Castellano,14.0,42.0,4.0,Rural,Sierra,Comercio,1 a 5,0,Secundaria,1,0,6.8456032412597105
@@ -9772,6 +9826,7 @@ Castellano,0.0,42.0,2.0,Urbano,Lima Metropolitana,Comercio,1 a 5,0,Superior univ
 Otra lengua originaria,46.0,30.0,6.0,Urbano,Selva,Construccion,51 a mas,1,Primaria,1,0,6.576511350905156
 Castellano,17.0,37.0,3.0,Urbano,Selva,Construccion,6 a 10,0,Superior no universitaria,0,0,7.1827699577062365
 Castellano,32.0,49.0,5.0,Urbano,Lima Metropolitana,Construccion,11 a 50,0,Secundaria,1,1,7.330418317918412
+Castellano,0.0,36.0,3.0,Urbano,Selva,Comercio,51 a mas,1,Superior no universitaria,0,0,7.807920693958796
 Castellano,30.0,50.0,4.0,Urbano,Lima Metropolitana,Agropecuario,1 a 5,0,Superior no universitaria,0,1,6.875789782975087
 Castellano,42.0,35.0,5.0,Urbano,Costa,Servicios,1 a 5,1,Primaria,0,1,7.5841021208637365
 Castellano,7.0,47.0,8.0,Urbano,Costa,Agropecuario,1 a 5,0,Superior universitaria,0,0,6.238402746987909
@@ -9848,6 +9903,7 @@ Castellano,13.0,49.0,4.0,Urbano,Selva,Construccion,1 a 5,0,Secundaria,1,0,6.7483
 Castellano,20.0,32.0,2.0,Urbano,Lima Metropolitana,Comercio,1 a 5,0,Superior no universitaria,1,0,6.927548102308689
 Castellano,3.0,57.0,2.0,Urbano,Costa,Servicios,51 a mas,1,Superior universitaria,0,0,7.29166302114036
 Castellano,33.0,33.0,1.0,Urbano,Sierra,Manufactura,6 a 10,0,Secundaria,0,1,8.184338005373432
+Castellano,0.0,45.0,4.0,Urbano,Costa,Manufactura,11 a 50,0,Superior universitaria,1,0,6.420532243051019
 Castellano,39.0,37.0,2.0,Urbano,Lima Metropolitana,Servicios,11 a 50,1,Secundaria,0,1,8.646075292816642
 Castellano,20.0,27.0,9.0,Urbano,Lima Metropolitana,Agropecuario,1 a 5,0,Secundaria,1,0,6.2020090628456765
 Castellano,0.0,44.0,4.0,Urbano,Sierra,Transporte,1 a 5,1,Superior no universitaria,1,0,6.942543104467801
@@ -9891,6 +9947,7 @@ Castellano,2.0,40.0,3.0,Urbano,Lima Metropolitana,Transporte,11 a 50,0,Superior 
 Castellano,26.0,54.0,4.0,Urbano,Costa,Construccion,6 a 10,1,Secundaria,0,1,7.251217315648569
 Castellano,16.0,41.0,6.0,Urbano,Costa,Servicios,51 a mas,0,Superior universitaria,0,0,7.637615222723968
 Castellano,25.0,36.0,4.0,Rural,Sierra,Agropecuario,1 a 5,0,Secundaria,0,1,5.7679771866981975
+Castellano,0.0,35.0,2.0,Urbano,Costa,Comercio,51 a mas,1,Superior universitaria,1,0,6.994859151693905
 Castellano,1.0,30.0,4.0,Urbano,Selva,Comercio,1 a 5,0,Secundaria,0,0,6.59988410456246
 Castellano,15.0,50.0,4.0,Urbano,Selva,Servicios,51 a mas,1,Secundaria,1,0,7.631179450426354
 Castellano,15.0,16.0,4.0,Urbano,Lima Metropolitana,Transporte,11 a 50,0,Superior universitaria,0,0,6.206696887150856
@@ -10044,7 +10101,6 @@ Castellano,18.0,38.0,3.0,Urbano,Lima Metropolitana,Servicios,1 a 5,1,Superior no
 Castellano,33.0,37.0,3.0,Urbano,Lima Metropolitana,Servicios,51 a mas,0,Superior no universitaria,1,0,7.367430756009201
 Quechua,16.0,20.0,5.0,Urbano,Lima Metropolitana,Agropecuario,11 a 50,1,Superior universitaria,1,0,6.729800175341384
 Castellano,20.0,16.0,4.0,Urbano,Lima Metropolitana,Comercio,1 a 5,0,Secundaria,1,0,6.476464541662614
-Castellano,0.0,58.0,1.0,Rural,Selva,Transporte,11 a 50,1,Secundaria,0,1,6.80454799900314
 Castellano,41.0,49.0,8.0,Rural,Selva,Agropecuario,1 a 5,0,Secundaria,1,0,6.470195606302941
 Castellano,29.0,18.0,5.0,Rural,Sierra,Construccion,1 a 5,0,Sin nivel,1,0,5.136327708726
 Castellano,40.0,62.0,3.0,Urbano,Lima Metropolitana,Comercio,11 a 50,1,Superior universitaria,0,0,6.8521051388899705
@@ -10329,6 +10385,7 @@ Castellano,15.0,48.0,10.0,Urbano,Lima Metropolitana,Servicios,1 a 5,0,Superior n
 Quechua,16.0,52.0,3.0,Urbano,Lima Metropolitana,Servicios,11 a 50,1,Superior universitaria,0,1,7.681841688297394
 Castellano,0.0,14.0,5.0,Urbano,Sierra,Servicios,51 a mas,1,Superior universitaria,0,0,6.400257445308821
 Castellano,5.0,48.0,2.0,Urbano,Sierra,Comercio,1 a 5,0,Secundaria,0,0,7.290408837524366
+Castellano,0.0,37.0,4.0,Urbano,Sierra,Transporte,1 a 5,0,Superior universitaria,1,0,6.100722458044504
 Castellano,34.0,61.0,2.0,Urbano,Costa,Servicios,1 a 5,0,Secundaria,1,1,7.989502820554716
 Castellano,24.0,26.0,4.0,Urbano,Lima Metropolitana,Manufactura,6 a 10,1,Superior no universitaria,1,0,7.16193227287652
 Castellano,3.0,37.0,1.0,Urbano,Selva,Construccion,1 a 5,0,Superior universitaria,0,1,6.833914963312915
@@ -10464,6 +10521,7 @@ Castellano,42.0,37.0,3.0,Rural,Selva,Construccion,1 a 5,0,Primaria,1,1,6.1476346
 Castellano,12.0,65.0,3.0,Rural,Selva,Agropecuario,1 a 5,0,Superior universitaria,1,0,6.578403630692295
 Castellano,17.0,24.0,3.0,Urbano,Sierra,Servicios,1 a 5,0,Secundaria,1,0,7.259552345396515
 Quechua,4.0,37.0,3.0,Urbano,Costa,Manufactura,6 a 10,0,Secundaria,1,0,5.945734695401808
+Quechua,0.0,47.0,4.0,Urbano,Costa,Manufactura,51 a mas,1,Superior universitaria,0,0,7.660745599610596
 Castellano,23.0,42.0,7.0,Urbano,Lima Metropolitana,Construccion,1 a 5,0,Secundaria,0,0,7.28829224676545
 Castellano,15.0,35.0,1.0,Urbano,Costa,Comercio,1 a 5,1,Superior universitaria,0,1,7.974529402968079
 Castellano,15.0,25.0,2.0,Rural,Costa,Agropecuario,1 a 5,0,Primaria,0,0,5.401776074916267
@@ -10789,6 +10847,7 @@ Castellano,16.0,57.0,5.0,Urbano,Costa,Transporte,1 a 5,0,Primaria,1,0,6.39982545
 Castellano,29.0,43.0,7.0,Urbano,Sierra,Manufactura,51 a mas,0,Primaria,0,0,7.049619358144816
 Castellano,28.0,56.0,6.0,Rural,Selva,Agropecuario,1 a 5,0,Primaria,1,0,5.4799720343542875
 Castellano,26.0,10.0,5.0,Urbano,Lima Metropolitana,Servicios,11 a 50,1,Secundaria,0,1,7.68285104218925
+Castellano,0.0,47.0,1.0,Urbano,Lima Metropolitana,Servicios,6 a 10,0,Superior universitaria,0,1,6.865609491968446
 Castellano,22.0,39.0,3.0,Urbano,Lima Metropolitana,Servicios,11 a 50,1,Secundaria,0,0,8.128658943968055
 Castellano,0.0,50.0,5.0,Urbano,Lima Metropolitana,Comercio,1 a 5,0,Superior no universitaria,1,0,6.778716635969734
 Castellano,11.0,46.0,9.0,Rural,Sierra,Agropecuario,1 a 5,0,Superior no universitaria,1,0,6.2035269284113745
@@ -11136,6 +11195,7 @@ Castellano,33.0,52.0,6.0,Urbano,Lima Metropolitana,Servicios,51 a mas,1,Secundar
 Castellano,12.0,38.0,4.0,Rural,Costa,Agropecuario,1 a 5,0,Superior universitaria,1,0,6.713757823398631
 Quechua,10.0,34.0,4.0,Urbano,Sierra,Comercio,1 a 5,0,Superior universitaria,0,0,6.818399337466026
 Castellano,22.0,65.0,8.0,Urbano,Costa,Servicios,51 a mas,1,Superior no universitaria,0,1,7.537712362205705
+Castellano,0.0,39.0,2.0,Urbano,Selva,Servicios,11 a 50,0,Superior universitaria,0,0,7.153927620477165
 Aimara,21.0,44.0,2.0,Urbano,Lima Metropolitana,Agropecuario,1 a 5,0,Secundaria,1,0,6.137014056983638
 Castellano,18.0,16.0,6.0,Urbano,Lima Metropolitana,Servicios,51 a mas,1,Superior no universitaria,0,0,7.869814471417135
 Castellano,20.0,35.0,5.0,Rural,Sierra,Comercio,1 a 5,0,Secundaria,0,0,6.530454797821138
@@ -11149,6 +11209,7 @@ Castellano,21.0,40.0,3.0,Urbano,Sierra,Construccion,11 a 50,1,Superior no univer
 Castellano,20.0,57.0,3.0,Urbano,Lima Metropolitana,Servicios,51 a mas,1,Secundaria,1,1,7.323817373503156
 Quechua,50.0,32.0,6.0,Rural,Sierra,Agropecuario,1 a 5,0,Primaria,0,1,5.255514244222727
 Castellano,0.0,41.0,3.0,Urbano,Selva,Comercio,1 a 5,0,Superior no universitaria,1,0,6.9899986403631535
+Castellano,0.0,30.0,7.0,Urbano,Costa,Comercio,1 a 5,1,Superior universitaria,1,0,6.706483291669158
 Castellano,40.0,37.0,4.0,Urbano,Sierra,Manufactura,6 a 10,1,Primaria,0,1,6.642265134036853
 Castellano,36.0,37.0,4.0,Urbano,Lima Metropolitana,Agropecuario,1 a 5,0,Primaria,0,1,7.477276135077363
 Quechua,8.0,37.0,4.0,Rural,Sierra,Agropecuario,1 a 5,0,Superior no universitaria,0,0,6.004627533634263
@@ -11171,6 +11232,7 @@ Castellano,12.0,48.0,5.0,Urbano,Lima Metropolitana,Manufactura,51 a mas,1,Superi
 Castellano,26.0,23.0,4.0,Rural,Sierra,Manufactura,1 a 5,0,Secundaria,1,0,6.471031674971201
 Castellano,50.0,56.0,5.0,Urbano,Costa,Comercio,6 a 10,1,Secundaria,0,1,7.1376519763889785
 Castellano,13.0,51.0,2.0,Urbano,Sierra,Servicios,1 a 5,0,Secundaria,0,0,7.301181543478545
+Castellano,0.0,48.0,4.0,Urbano,Lima Metropolitana,Servicios,51 a mas,1,Superior no universitaria,1,0,6.1034530490560295
 Castellano,54.0,40.0,3.0,Urbano,Sierra,Manufactura,11 a 50,0,Primaria,0,1,5.8065797079108625
 Castellano,22.0,43.0,4.0,Urbano,Lima Metropolitana,Comercio,11 a 50,1,Superior no universitaria,1,0,7.459425297017507
 Castellano,11.0,44.0,4.0,Urbano,Sierra,Transporte,51 a mas,1,Superior universitaria,1,0,8.19222453417844
@@ -11936,6 +11998,7 @@ Quechua,9.0,45.0,4.0,Urbano,Lima Metropolitana,Manufactura,51 a mas,1,Secundaria
 Quechua,38.0,51.0,4.0,Urbano,Selva,Servicios,6 a 10,0,Secundaria,1,0,7.754198488545061
 Castellano,0.0,42.0,3.0,Urbano,Lima Metropolitana,Manufactura,11 a 50,1,Superior universitaria,0,0,7.857763145528203
 Castellano,10.0,52.0,4.0,Urbano,Costa,Servicios,1 a 5,0,Secundaria,0,0,6.134005233890092
+Castellano,0.0,32.0,3.0,Urbano,Lima Metropolitana,Comercio,1 a 5,0,Superior universitaria,0,0,7.177339570061719
 Castellano,36.0,48.0,4.0,Urbano,Lima Metropolitana,Servicios,51 a mas,1,Secundaria,1,1,7.570680337352496
 Quechua,31.0,46.0,3.0,Rural,Sierra,Transporte,11 a 50,1,Secundaria,1,1,6.736872054329012
 Castellano,3.0,18.0,5.0,Urbano,Lima Metropolitana,Comercio,6 a 10,0,Superior universitaria,1,0,6.316062997077524
@@ -12444,7 +12507,6 @@ Castellano,13.0,56.0,4.0,Urbano,Costa,Comercio,1 a 5,1,Superior no universitaria
 Castellano,34.0,43.0,2.0,Urbano,Lima Metropolitana,Transporte,1 a 5,0,Secundaria,0,1,5.944896911291647
 Castellano,24.0,25.0,6.0,Urbano,Sierra,Transporte,6 a 10,0,Secundaria,0,0,6.849924874701297
 Castellano,3.0,40.0,7.0,Urbano,Costa,Manufactura,11 a 50,1,Superior universitaria,0,0,6.4460213612188575
-Castellano,0.0,22.0,1.0,Urbano,Lima Metropolitana,Comercio,1 a 5,0,Secundaria,1,1,6.719592696563173
 Quechua,35.0,38.0,4.0,Urbano,Sierra,Comercio,1 a 5,0,Sin nivel,1,0,6.222635790109421
 Quechua,47.0,37.0,6.0,Urbano,Selva,Servicios,1 a 5,0,Sin nivel,0,1,6.288601778330518
 Quechua,21.0,55.0,7.0,Urbano,Sierra,Servicios,6 a 10,0,Primaria,1,0,6.432039365662906
@@ -12462,6 +12524,7 @@ Castellano,10.0,33.0,5.0,Urbano,Lima Metropolitana,Comercio,11 a 50,0,Superior n
 Castellano,28.0,38.0,3.0,Urbano,Costa,Servicios,1 a 5,1,Superior no universitaria,0,0,7.233542057467464
 Castellano,40.0,45.0,4.0,Urbano,Costa,Servicios,1 a 5,0,Secundaria,1,0,7.944804171990171
 Castellano,30.0,61.0,2.0,Urbano,Costa,Manufactura,51 a mas,0,Secundaria,1,0,6.487592690113389
+Castellano,0.0,47.0,5.0,Urbano,Lima Metropolitana,Comercio,51 a mas,0,Superior no universitaria,0,0,6.9280479822498995
 Castellano,0.0,46.0,3.0,Urbano,Sierra,Comercio,1 a 5,0,Secundaria,0,0,5.706578561958202
 Quechua,9.0,52.0,6.0,Rural,Sierra,Agropecuario,1 a 5,0,Secundaria,0,1,6.002058235318851
 Quechua,47.0,41.0,4.0,Urbano,Sierra,Servicios,1 a 5,0,Primaria,1,1,6.525498756010854
@@ -12747,6 +12810,7 @@ Castellano,35.0,33.0,7.0,Urbano,Selva,Construccion,1 a 5,0,Primaria,0,0,6.831381
 Quechua,35.0,38.0,6.0,Urbano,Sierra,Comercio,1 a 5,1,Primaria,0,0,6.996333760754728
 Castellano,28.0,20.0,7.0,Rural,Sierra,Agropecuario,1 a 5,0,Primaria,1,0,5.425478512164716
 Castellano,28.0,52.0,6.0,Rural,Sierra,Agropecuario,1 a 5,0,Superior no universitaria,1,0,6.432891860064749
+Castellano,0.0,53.0,2.0,Urbano,Sierra,Transporte,1 a 5,1,Superior universitaria,1,0,6.9005896671972256
 Castellano,9.0,42.0,3.0,Urbano,Lima Metropolitana,Servicios,1 a 5,1,Superior universitaria,0,1,7.689018642675255
 Quechua,2.0,44.0,4.0,Urbano,Sierra,Servicios,11 a 50,0,Superior universitaria,1,0,6.9238451401310845
 Quechua,37.0,41.0,5.0,Urbano,Sierra,Servicios,6 a 10,0,Primaria,1,0,7.000115657852944

@@ -6,12 +6,11 @@ Entrega: **domingo 6 de diciembre de 2026, 11:59 pm**
 
 | Archivo | Qué es |
 |---|---|
-| [PLAN_PC1.md](PLAN_PC1.md) | Plan del grupo: reparto, cronograma, decisiones de limpieza y checklist |
-| `PC1_Diplomatura_2026.pdf` | Enunciado de la PC1 (5 p.) |
+| `PC1_Diplomatura_2026.pdf` | Enunciado de la PC1 |
 | `empleo_informalidad_peru.csv` | Dataset de la PC1 |
-| `pc1/` | Notebooks del grupo (se crean en la reunión de arranque) |
-
-Enunciado resumido en [01_curso_y_evaluaciones.md](curso/0_apuntes/01_curso_y_evaluaciones.md#4-pc1-práctica-calificada-1-20-pts).
+| `pc1/P1_descenso_gradiente.ipynb` | Pregunta 1 |
+| `pc1/P2_informalidad.ipynb` | Pregunta 2 |
+| `pc1/empleo_limpio.csv` | Base limpia de la P2, para la P3 |
 
 ## Material del curso (`curso/`)
 
@@ -28,7 +27,3 @@ Enunciado resumido en [01_curso_y_evaluaciones.md](curso/0_apuntes/01_curso_y_ev
 - **Idea general del proyecto:** 15 de diciembre (1 página).
 - **Exposiciones:** 6, 9 y 10 de enero.
 - **Propuesta final:** 17 de enero (máximo 3,000 palabras / 10 páginas).
-
-## Nota técnica
-
-En esta PC, `python` no tiene pandas. El intérprete con pandas 3.1.1 es **`py -3.15`**.
