@@ -4,7 +4,7 @@
 |---|---|
 | `idea_general.md` | Propuesta (máximo dos caras) para entregar el 15 de diciembre |
 | `sustento_investigacion.md` | Feedback de Alex Quispe, recomendaciones del profesor, conteo de datos y pendientes |
-| `literatura.md` | Estudios y fuentes de datos, con enlaces y nivel de lectura |
+| `literatura.md` | 21 estudios y fuentes de datos, con enlaces, nivel de lectura y comparación de temas posibles |
 | `conteo_celdas.py` | Código que cuenta las celdas con bosque y con pérdida |
 | `../curso/5_transcripciones/` | Transcripciones de las clases (no subir a GitHub: incluyen voces de compañeros) |
 
