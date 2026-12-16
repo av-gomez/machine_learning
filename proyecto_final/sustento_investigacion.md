@@ -40,6 +40,10 @@
 - También dijo que los transformers visuales existen, pero que no se ha visto que sean sistemáticamente mejores.
 - Por eso la versión 2 usa una CNN como modelo principal y Random Forest solo como referencia.
 
+**Métricas (clase 5, 2:20 a 2:53; clase 6, 0:25 a 0:28)**
+- Precisión: cuando el falso positivo es costoso. Recall: cuando el falso negativo es costoso. F1: cuando importan ambos o hay desbalance.
+- En la exposición espera que se justifique la métrica según el tema.
+
 **Cierre de la clase 8 (2:48 a 2:50)**
 - La idea general es el 15 y la dirigida el miércoles 16. Las respuestas son: viable, no viable o incierto; si es incierto, dirá qué falta.
 - El primer día (6 de enero) suelen exponer primero quienes ya tenían la idea viable y bien definida.
