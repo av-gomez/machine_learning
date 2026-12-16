@@ -1,3 +1,4 @@
+# Integrantes: Amanda Valery Gomez Flores (20212030) y Jhanela Luz Carhuaz Fuster (20205860)
 """Descarga las bandas de Sentinel-2 (junio a octubre de 2020 y de 2025) y guarda la mediana sin nubes.
 Fuente: Microsoft Planetary Computer, gratis y sin clave. Salida: datos/<zona>_<año>.npz"""
 import io, sys, time

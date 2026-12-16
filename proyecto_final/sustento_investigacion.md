@@ -1,4 +1,6 @@
-# Sustento de la propuesta (para uso propio, no se entrega)
+# Sustento de la propuesta (para uso del grupo, no se entrega)
+
+**Integrantes:** Amanda Valery Gomez Flores (20212030) y Jhanela Luz Carhuaz Fuster (20205860)
 
 ## 1. Qué dijo Alex Quispe (clase de Python, 29:48 a 30:45)
 - Usar modelos de machine learning que ya existen para identificar áreas deforestadas, con imágenes Sentinel.
@@ -33,12 +35,17 @@
 | Exposición: 10 a 12 minutos, unas 12 diapositivas, poco texto | Para enero |
 | Usarán herramientas para detectar textos hechos con IA. Lo peor es enviar algo sin leerlo; hay que poder defender cada cosa | Reescribir con palabras propias y repasar cada decisión |
 
+**Clave para el método (clase 8, 1:57 a 1:58)**
+- Si una propuesta trabaja con imágenes y usa Random Forest, para él es señal de no estar al tanto del estado del arte. Para imágenes corresponden las redes convolucionales.
+- También dijo que los transformers visuales existen, pero que no se ha visto que sean sistemáticamente mejores.
+- Por eso la versión 2 usa una CNN como modelo principal y Random Forest solo como referencia.
+
 **Cierre de la clase 8 (2:48 a 2:50)**
 - La idea general es el 15 y la dirigida el miércoles 16. Las respuestas son: viable, no viable o incierto; si es incierto, dirá qué falta.
 - El primer día (6 de enero) suelen exponer primero quienes ya tenían la idea viable y bien definida.
 - Son 10 minutos de exposición y unos 4 de comentarios (al inicio de la clase dijo entre 10 y 12).
 - Poner algo que no se puede explicar "al mínimo detalle" implica nota baja.
-- Para imágenes recomendó redes convolucionales (2:45). Hay que saber justificar por qué aquí se usan Random Forest y Boosting.
+- Para imágenes recomendó redes convolucionales (2:45).
 
 La búsqueda en las clases 1, 3 y 4 fue por temas, no una lectura completa. De la clase 8 se leyeron las instrucciones. Faltan el resto de la 8 y las clases 2, 5, 6 y 7.
 

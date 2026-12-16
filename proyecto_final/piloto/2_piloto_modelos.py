@@ -1,3 +1,4 @@
+# Integrantes: Amanda Valery Gomez Flores (20212030) y Jhanela Luz Carhuaz Fuster (20205860)
 """Piloto: detectar pérdida de bosque 2021-2025 por celda de 1 ha. Entrena en Alto Mayo y explora Puno."""
 import json, warnings
 from pathlib import Path

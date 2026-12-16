@@ -1,3 +1,4 @@
+# Integrantes: Amanda Valery Gomez Flores (20212030) y Jhanela Luz Carhuaz Fuster (20205860)
 from PIL import Image; import numpy as np, math
 Image.MAX_IMAGE_PIXELS=None
 R="C:/Users/BYA/Documents/proyecto/datos/recortes/"

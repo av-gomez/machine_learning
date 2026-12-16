@@ -1,0 +1,17 @@
+,recall,precision,F1,AUC-PR
+Lasso logit,0.797,0.708,0.749,0.819
+Lasso logit en sandia,0.526,0.106,0.176,0.115
+Lasso logit en carabaya,0.587,0.067,0.121,0.075
+Random Forest,0.838,0.724,0.777,0.878
+Random Forest en sandia,0.492,0.29,0.365,0.293
+Random Forest en carabaya,0.507,0.241,0.327,0.268
+Boosting,0.825,0.755,0.789,0.882
+Boosting en sandia,0.46,0.267,0.338,0.236
+Boosting en carabaya,0.456,0.224,0.301,0.205
+Regla: NDVI cae 0.2 o más,0.17,0.849,0.283,
+Regla: NDVI cae 0.2 o más en sandia,0.073,0.423,0.124,
+Regla: NDVI cae 0.2 o más en carabaya,0.103,0.45,0.168,
+Alertas GLAD-S2,0.776,0.982,0.867,
+Alertas GLAD-S2 en sandia,0.311,0.84,0.454,
+Alertas GLAD-S2 en carabaya,0.45,0.668,0.538,
+Marcar todo como pérdida,1.0,0.189,0.319,0.189

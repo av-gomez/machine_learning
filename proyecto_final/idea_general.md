@@ -1,5 +1,10 @@
 # Detección de deforestación en la zona cafetalera de Alto Mayo con machine learning e imágenes Sentinel-2
 
+Integrantes:
+
+- Amanda Valery Gomez Flores (20212030)
+- Jhanela Luz Carhuaz Fuster (20205860)
+
 ## Tema y relevancia
 
 Desde el 30 de diciembre de 2026, los operadores medianos y grandes de la Unión Europea deberán demostrar que el café que compran no proviene de tierras deforestadas después de 2020. En el Perú lo producen 223 mil familias y el 85 % trabaja entre 1 y 5 hectáreas. Una alerta equivocada puede dejar a una familia fuera de ese mercado, y una omisión puede dejar pasar café de una zona deforestada.
@@ -29,7 +34,7 @@ Se compararán un logit con Lasso, como modelo simple de base, con Random Forest
 
 Primero se separará un conjunto de prueba que no se usará en ningún momento del entrenamiento. Con el resto se hará validación cruzada K-Fold para elegir los parámetros. Los grupos se formarán por bloques de territorio, porque las celdas vecinas se parecen y dividirlas al azar exagera el desempeño (Ploton et al., 2020). El desbalance se tratará con pesos por clase, solo en el entrenamiento.
 
-En el conjunto de prueba se etiquetará a mano una muestra de celdas, comparando imágenes de 2020 y 2025. Así se evaluarán con la misma referencia el modelo, el mapa de Hansen y las reglas de Chacra Clara, un prototipo propio del curso de Python Intermedio. Se reportarán recall, precisión y F1, porque con 82 % de casos negativos la exactitud sería engañosa.
+En el conjunto de prueba se etiquetará a mano una muestra de celdas, comparando imágenes de 2020 y 2025. Así se evaluarán con la misma referencia el modelo, el mapa de Hansen y las reglas de Chacra Clara, un prototipo que Amanda Gomez presentó en el curso de Python Intermedio. Se reportarán recall, precisión y F1, porque con 82 % de casos negativos la exactitud sería engañosa.
 
 ## Limitaciones
 

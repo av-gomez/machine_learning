@@ -1,0 +1,4 @@
+,AUC-PR al azar,AUC-PR por bloques
+Lasso logit,0.842,0.831
+Random Forest,0.89,0.87
+Boosting,0.891,0.87

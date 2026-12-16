@@ -1,0 +1,6 @@
+modelo,mean,std,min,max
+Alertas GLAD-S2,0.839,0.049,0.746,0.892
+Boosting,0.792,0.038,0.739,0.848
+Lasso logit,0.759,0.042,0.695,0.816
+Random Forest,0.791,0.037,0.729,0.847
+Regla: NDVI cae 0.2 o más,0.279,0.033,0.235,0.33

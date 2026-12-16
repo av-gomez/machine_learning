@@ -1,5 +1,7 @@
 # Literatura encontrada
 
+**Integrantes:** Amanda Valery Gomez Flores (20212030) y Jhanela Luz Carhuaz Fuster (20205860)
+
 ## Cómo ayuda a definir el tema
 | Tema posible | Qué ya existe | Qué falta | ¿Conviene? |
 |---|---|---|---|
