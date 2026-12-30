@@ -13,5 +13,4 @@
 | `../curso/5_transcripciones/` | Transcripciones de las clases (no subir a GitHub: incluyen voces de compañeros) |
 
 ## Estado de las transcripciones
-- Listas: clases 1, 3, 4, 5 y 8, y la presentación propia de Python.
-- En proceso o en cola: clases 6, 7 y 2.
+- Listas: clases 1 a 8, y la presentación propia de Python.
